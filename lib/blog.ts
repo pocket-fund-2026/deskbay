@@ -161,6 +161,14 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-11-05",
     readingTime: "3 min read",
   },
+  {
+    slug: "room-to-spread-out-cafes-in-mumbai-to-work-from",
+    title: "Mumbai cafes with room to spread out: large tables to work at",
+    description:
+      "The Mumbai cafes recorded with large tables or plenty of seating, ranked by workability score, with the count by area and what room does not tell you.",
+    date: "2026-11-21",
+    readingTime: "3 min read",
+  },
 ];
 
 export function getPost(slug: string) {
