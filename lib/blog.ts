@@ -169,6 +169,14 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-11-21",
     readingTime: "3 min read",
   },
+  {
+    slug: "heritage-building-cafes-in-mumbai-to-work-from",
+    title: "Mumbai cafes in heritage buildings you can actually work from",
+    description:
+      "The Mumbai cafes recorded in heritage buildings that still score as workable, ranked by workability, with the count by area and why the Irani cafes are not on it.",
+    date: "2026-11-23",
+    readingTime: "3 min read",
+  },
 ];
 
 export function getPost(slug: string) {
