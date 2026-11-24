@@ -77,7 +77,7 @@ export default async function CafePage({ params }: { params: Promise<{ slug: str
   if (!cafe) notFound();
 
   const areaName = AREAS[cafe.area].name;
-  const nearby = nearbyCafes(cafe, 3);
+  const nearby = nearbyCafes(cafe);
   const insight = cafeInsight(cafe);
   const visit = getVisit(cafe.slug);
   // Closest listed cafes by straight-line distance from the recorded coordinates.

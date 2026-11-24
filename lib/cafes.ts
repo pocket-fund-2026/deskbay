@@ -1,6 +1,7 @@
 import raw from "@/data/cafes.json";
 import merged from "@/data/merged-slugs.json";
 import { hasVisitData } from "@/lib/visits";
+import { distanceKm } from "@/lib/distance";
 
 export type CafeScores = {
   wifi: number | null;
@@ -188,9 +189,14 @@ export function getCafe(slug: string) {
   return CAFES.find((c) => c.slug === slug);
 }
 
-export function nearbyCafes(cafe: Cafe, limit = 3) {
+/**
+ * Nearest indexable cafes in the same area. Ranked by distance, not score: ranking by score gave every
+ * cafe the same top three, so the other pages in an area had almost no internal links and Google left
+ * them "discovered, not indexed". Distance spreads links across the whole set; noindexed pages are skipped.
+ */
+export function nearbyCafes(cafe: Cafe, limit = 6) {
   return cafesByArea(cafe.area)
-    .filter((c) => c.slug !== cafe.slug)
-    .sort((a, b) => (b.workability ?? -1) - (a.workability ?? -1))
+    .filter((c) => c.slug !== cafe.slug && isIndexable(c))
+    .sort((a, b) => distanceKm(cafe, a) - distanceKm(cafe, b))
     .slice(0, limit);
 }
