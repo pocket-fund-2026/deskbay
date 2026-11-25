@@ -177,6 +177,14 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-11-23",
     readingTime: "3 min read",
   },
+  {
+    slug: "specialty-coffee-cafes-in-mumbai-roasters-and-chains",
+    title: "Specialty coffee cafes in Mumbai: 22 roasters and chains",
+    description:
+      "22 Mumbai cafes recorded as specialty coffee or roasteries: which roast their own, how many sit in each area, and which also work as a place to work.",
+    date: "2026-11-25",
+    readingTime: "3 min read",
+  },
 ];
 
 export function getPost(slug: string) {
