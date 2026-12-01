@@ -185,6 +185,14 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-11-25",
     readingTime: "3 min read",
   },
+  {
+    slug: "late-night-cafes-in-mumbai-to-work-from",
+    title: "Late-night cafes in Mumbai to work from: open till midnight",
+    description:
+      "The Mumbai cafes recorded as open until midnight or later every day, ranked by workability score, with closing times and the count by area.",
+    date: "2026-12-01",
+    readingTime: "3 min read",
+  },
 ];
 
 export function getPost(slug: string) {
