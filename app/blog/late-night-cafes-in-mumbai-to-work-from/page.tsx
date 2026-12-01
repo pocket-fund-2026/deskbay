@@ -20,7 +20,7 @@ export default function Post() {
   const scored = byScore(late).filter((c) => c.workability !== null);
   const top = scored.slice(0, 10);
   const areas = countByArea(late).filter((a) => a.n > 0);
-  const names = top.slice(0, 3).map((c) => c.name).join(", ");
+  const names = top.slice(0, 3).map((c) => c.name).join("; ");
   const hours = (c: Cafe) => c.openingHours;
   const answer = `${late.length} of the ${withHours.length} Mumbai cafes with readable opening hours on our map are recorded as open until midnight or later all seven days, and ${past.length} of those until 12:30am or later. ${areas[0].area.name} has the most (${areas[0].n}). The highest scoring to work from are ${names}. Counts as of ${DATA_AS_OF}.`;
   const faqs = [
