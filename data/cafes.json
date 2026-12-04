@@ -20847,14 +20847,14 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Boojee%20Cafe%2C%20BKC%2C%20Unit%20105%2C%20106%2C%20Ground%20Floor%2C%20A%20Wing%2C%20Bandra%20Kurla%20Complex%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in BKC, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in BKC. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
         "charging": null,
         "quiet": null,
         "seating": null,
-        "work": null
+        "work": 3
       },
       "attrs": {
         "wifi": null,
@@ -20863,7 +20863,7 @@
         "noise": null,
         "seating": null,
         "seatingStyles": null,
-        "stay": null,
+        "stay": "medium",
         "peakCrowd": null,
         "avgFoodCost": null
       },
@@ -20872,14 +20872,15 @@
         "charging": null,
         "quiet": null,
         "seating": null,
-        "work": null
+        "work": "“in a laptop-friendly corner between meetings.” (timeout.com)"
       },
       "toggles": [],
       "tags": [],
       "sources": [
-        "district.in"
+        "district.in",
+        "timeout.com"
       ],
-      "lastVerifiedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-04",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -20905,7 +20906,7 @@
         "charging": null,
         "quiet": null,
         "seating": 3,
-        "work": null
+        "work": 3.2
       },
       "attrs": {
         "wifi": null,
@@ -20914,7 +20915,7 @@
         "noise": null,
         "seating": "Some tables",
         "seatingStyles": null,
-        "stay": null,
+        "stay": "medium",
         "peakCrowd": null,
         "avgFoodCost": null
       },
@@ -20923,14 +20924,14 @@
         "charging": null,
         "quiet": null,
         "seating": "“The ambience is also very cozy.” (district.in)",
-        "work": null
+        "work": "“❖Indoor seating ❖Work friendly” (district.in)"
       },
       "toggles": [],
       "tags": [],
       "sources": [
         "district.in"
       ],
-      "lastVerifiedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-04",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -21000,14 +21001,14 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nuvola%20Cafe%2C%20Shimpoli%20Road%2C%20Shop%208%2C%20Plot%202%2C%20Om%20Shivam%20Premises%20CHSL%2C%20Ward%20R%2FC%2C%20Haridas%20Nagar%2C%20Shimpoli%20Road%2C%20Borivali%20West%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in Shimpoli Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Shimpoli Road. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
         "charging": null,
         "quiet": null,
         "seating": null,
-        "work": null
+        "work": 3.4
       },
       "attrs": {
         "wifi": null,
@@ -21016,7 +21017,7 @@
         "noise": null,
         "seating": null,
         "seatingStyles": null,
-        "stay": null,
+        "stay": "long",
         "peakCrowd": null,
         "avgFoodCost": null
       },
@@ -21025,14 +21026,14 @@
         "charging": null,
         "quiet": null,
         "seating": null,
-        "work": null
+        "work": "“This place is definitely to be tried if you are finding a cozy place to sit n sip coffee while finding your work!” (district.in)"
       },
       "toggles": [],
       "tags": [],
       "sources": [
         "district.in"
       ],
-      "lastVerifiedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-04",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -21051,7 +21052,165 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20VJ%20Caf%C3%A9%2C%20Kings%20Circle%2C%20Plot%20362%2C%20Broadway%20Building%2C%20Kings%20Circle%2C%20Dr.%20Babasaheb%20Ambedkar%20Road%2C%20Matunga%20East%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in Kings Circle, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Kings Circle. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 1,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“There is no place to sit and eat. A small place having 2-3 staff members only.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "house-of-croissant-chapel-road",
+      "name": "House of Croissant, Chapel Road",
+      "area": "bandra",
+      "neighborhood": "Chapel Road, Bandra West",
+      "address": "Ground Floor, Shop No. 2, 87 Chapel Road, Sayed Wadi, Mount Mary, Bandra West, Mumbai 400050",
+      "latitude": 19.050761,
+      "longitude": 72.82724,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=House%20of%20Croissant%2C%20Chapel%20Road%2C%20Ground%20Floor%2C%20Shop%20No.%202%2C%2087%20Chapel%20Road%2C%20Sayed%20Wadi%2C%20Mount%20Mary%2C%20Bandra%20West%2C%20Mumbai%20400050",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chapel Road. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“Reservation available Free wifi SwiggyPay accepted” (swiggy.com)",
+        "charging": null,
+        "quiet": "“absolutely stands apart from the usual overcrowded cafés in and around Bandra” (district.in)",
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "paperboard.co.in",
+        "swiggy.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "esc-coffee-x-deli-carter-road",
+      "name": "ESC. Coffee X Deli, Carter Road",
+      "area": "bandra",
+      "neighborhood": "Carter Road, Bandra West",
+      "address": "Carter Road, Bandra West, Mumbai",
+      "latitude": 19.061761,
+      "longitude": 72.822282,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=ESC.%20Coffee%20X%20Deli%2C%20Carter%20Road%2C%20Carter%20Road%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Carter Road. Published evidence covers 4 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 2,
+        "work": 3.2
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“Parking available Free wifi” (swiggy.com)",
+        "charging": null,
+        "quiet": "“promises great views and a calm, soothing vibe fit for both work and great conversations” (district.in)",
+        "seating": "“Seating is a bit congested though!” (district.in)",
+        "work": "“a calm, soothing vibe fit for both work and great conversations” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "paperboard.co.in",
+        "swiggy.com",
+        "district.in",
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 2.9,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-village-shop-pali-hill",
+      "name": "The Village Shop, Pali Hill",
+      "area": "bandra",
+      "neighborhood": "Pali Hill, Bandra West",
+      "address": "5AA, Unit No 3, Ground Floor, Mac Ronells Bungalow, Saint Andrews Extension, next to Learner's Academy, Pali Hill, Bandra West, Mumbai, 400050",
+      "latitude": 19.064913,
+      "longitude": 72.827033,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Village%20Shop%2C%20Pali%20Hill%2C%205AA%2C%20Unit%20No%203%2C%20Ground%20Floor%2C%20Mac%20Ronells%20Bungalow%2C%20Saint%20Andrews%20Extension%2C%20next%20to%20Learner%27s%20Academy%2C%20Pali%20Hill%2C%20Bandra%20West%2C%20Mumbai%2C%20400050",
+      "openingHours": null,
+      "editorialNote": "A cafe in Pali Hill, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
@@ -21081,9 +21240,372 @@
       "toggles": [],
       "tags": [],
       "sources": [
-        "district.in"
+        "timeout.com"
       ],
-      "lastVerifiedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "journal-santacruz-west",
+      "name": "Journal, Santacruz West",
+      "area": "andheri-juhu",
+      "neighborhood": "Santacruz West",
+      "address": "396-3, North Ave, Potohar Nagar, Santacruz (West), Mumbai, 400054",
+      "latitude": 19.0844,
+      "longitude": 72.83729,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Journal%2C%20Santacruz%20West%2C%20396-3%2C%20North%20Ave%2C%20Potohar%20Nagar%2C%20Santacruz%20%28West%29%2C%20Mumbai%2C%20400054",
+      "openingHours": null,
+      "editorialNote": "A cafe in Santacruz West. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.5,
+        "seating": 3.5,
+        "work": 3.5
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“A lovely quiet place.” (district.in)",
+        "seating": "“Thankfully the place is quite spacious with black ceilings, and wooden tables and chairs” (knocksense.com)",
+        "work": "“Have gone y here for work a lot of time.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "timeout.com",
+        "district.in",
+        "wanderlog.com",
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.5,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "rumbabaa-veera-desai",
+      "name": "RumBabaa, Veera Desai",
+      "area": "andheri-juhu",
+      "neighborhood": "Veera Desai, Andheri West",
+      "address": "Remi Commercio, Shop no.9, Ground Floor, Off New Link Rd, opposite Yash Raj Films, Andheri West",
+      "latitude": 19.139182,
+      "longitude": 72.836656,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=RumBabaa%2C%20Veera%20Desai%2C%20Remi%20Commercio%2C%20Shop%20no.9%2C%20Ground%20Floor%2C%20Off%20New%20Link%20Rd%2C%20opposite%20Yash%20Raj%20Films%2C%20Andheri%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Veera Desai. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.3,
+        "seating": 3.5,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“you can leave the noise and cacophony of the crowded streets behind” (freepressjournal.in)",
+        "seating": "“With multiple seating options this place runs full even on weekdays.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "freepressjournal.in",
+        "district.in",
+        "timeout.com"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "slow-cafe-mahavir-nagar",
+      "name": "Slow Cafe, Mahavir Nagar",
+      "area": "malad-borivali",
+      "neighborhood": "Mahavir Nagar, Kandivali West",
+      "address": "4, Mahavir Nagar, Kandivali West, Mumbai, Maharashtra",
+      "latitude": 19.214988,
+      "longitude": 72.837864,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Slow%20Cafe%2C%20Mahavir%20Nagar%2C%204%2C%20Mahavir%20Nagar%2C%20Kandivali%20West%2C%20Mumbai%2C%20Maharashtra",
+      "openingHours": null,
+      "editorialNote": "A cafe in Mahavir Nagar. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": 3.1
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": "“perfect for a solo coffee, a long chat with friends, or even a little work time.” (curlytales.com)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "curlytales.com"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cordeliere-s-cafe-chapel-road",
+      "name": "Cordeliere's Cafe, Chapel Road",
+      "area": "bandra",
+      "neighborhood": "Chapel Road, Bandra West",
+      "address": "12, Chapel Rd, General Arunkumar Vaidya Nagar, Bandra West",
+      "latitude": 19.051549,
+      "longitude": 72.828326,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cordeliere%27s%20Cafe%2C%20Chapel%20Road%2C%2012%2C%20Chapel%20Rd%2C%20General%20Arunkumar%20Vaidya%20Nagar%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chapel Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "kink-coffee-ranwar",
+      "name": "Kink Coffee, Ranwar",
+      "area": "bandra",
+      "neighborhood": "Ranwar, Bandra West",
+      "address": "Dunhill Apartments, Co.Op. society, 5, Waroda Rd, Ranwar, Bandra West",
+      "latitude": 19.05378,
+      "longitude": 72.829566,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kink%20Coffee%2C%20Ranwar%2C%20Dunhill%20Apartments%2C%20Co.Op.%20society%2C%205%2C%20Waroda%20Rd%2C%20Ranwar%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Ranwar, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "thought-coffee-chapel-road",
+      "name": "Thought Coffee, Chapel Road",
+      "area": "bandra",
+      "neighborhood": "Chapel Road, Bandra West",
+      "address": "Shop number 13, Pearl Heaven, Chapel Rd, opposite Bandra Born, St Sebastian Colony, Mount Mary, Bandra West",
+      "latitude": 19.051849,
+      "longitude": 72.828526,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thought%20Coffee%2C%20Chapel%20Road%2C%20Shop%20number%2013%2C%20Pearl%20Heaven%2C%20Chapel%20Rd%2C%20opposite%20Bandra%20Born%2C%20St%20Sebastian%20Colony%2C%20Mount%20Mary%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chapel Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "curlytales.com"
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "that-grocery-cafe-by-foodstories-hill-road",
+      "name": "That Grocery Café by Foodstories, Hill Road",
+      "area": "bandra",
+      "neighborhood": "Hill Road, Bandra West",
+      "address": "Ground Floor, Globus Building, Hill Road, Bandra West",
+      "latitude": 19.054611,
+      "longitude": 72.824885,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=That%20Grocery%20Caf%C3%A9%20by%20Foodstories%2C%20Hill%20Road%2C%20Ground%20Floor%2C%20Globus%20Building%2C%20Hill%20Road%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Hill Road. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 2.5,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“The F&B zone seats around 20-22 across a scatter of low tables, a high table, and a window counter,” (timeout.com)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "curlytales.com",
+        "timeout.com"
+      ],
+      "lastVerifiedAt": "2026-12-04",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
