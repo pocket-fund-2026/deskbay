@@ -21611,6 +21611,519 @@
       "workability": null,
       "images": [],
       "menuUrl": null
+    },
+    {
+      "slug": "prithvi-cafe-juhu",
+      "name": "Prithvi Cafe, Juhu",
+      "area": "andheri-juhu",
+      "neighborhood": "Juhu",
+      "address": "Prithvi Theatre, Janki Kutir, Juhu Church Road, Juhu, Mumbai, 400049",
+      "latitude": 19.109287,
+      "longitude": 72.826518,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Prithvi%20Cafe%2C%20Juhu%2C%20Prithvi%20Theatre%2C%20Janki%20Kutir%2C%20Juhu%20Church%20Road%2C%20Juhu%2C%20Mumbai%2C%20400049",
+      "openingHours": null,
+      "editorialNote": "A cafe in Juhu. Published evidence covers 4 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 1.5,
+        "charging": 0.5,
+        "quiet": null,
+        "seating": 1.8,
+        "work": 0.5
+      },
+      "attrs": {
+        "wifi": "Slow",
+        "charging": "Few",
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": "short",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“wifi is basic at best.” (travell-xyz.pages.dev)",
+        "charging": "“sockets are basically nonexistent.” (travell-xyz.pages.dev)",
+        "quiet": null,
+        "seating": "“the seating is outdoor and casual.” (travell-xyz.pages.dev)",
+        "work": "“bring a notebook and pen, leave the laptop at home.” (travell-xyz.pages.dev)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "timeout.com",
+        "travell-xyz.pages.dev",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 1.1,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "street-coffee-naupada",
+      "name": "Street Coffee, Naupada",
+      "area": "thane",
+      "neighborhood": "Naupada, Thane West",
+      "address": "Shop 8, Sita Vihar, Lal Bahadur Shastri Marg, Naupada, Thane West, Thane",
+      "latitude": 19.192586,
+      "longitude": 72.969787,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Street%20Coffee%2C%20Naupada%2C%20Shop%208%2C%20Sita%20Vihar%2C%20Lal%20Bahadur%20Shastri%20Marg%2C%20Naupada%2C%20Thane%20West%2C%20Thane",
+      "openingHours": null,
+      "editorialNote": "A cafe in Naupada, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-verve-reloaded-naupada",
+      "name": "Cafe Verve - Reloaded, Naupada",
+      "area": "thane",
+      "neighborhood": "Naupada, Thane West",
+      "address": "Lake View Compound, Talaopali, Dr Moose Road, Near Raymond Shop, Naupada, Thane West, Thane",
+      "latitude": 19.194918,
+      "longitude": 72.973886,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Verve%20-%20Reloaded%2C%20Naupada%2C%20Lake%20View%20Compound%2C%20Talaopali%2C%20Dr%20Moose%20Road%2C%20Near%20Raymond%20Shop%2C%20Naupada%2C%20Thane%20West%2C%20Thane",
+      "openingHours": null,
+      "editorialNote": "A cafe in Naupada. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2.8,
+        "seating": 3.4,
+        "work": 3
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Low music and good for casual meetup with friends.” (district.in)",
+        "seating": "“Very comfortable seats to chill with your friends” (district.in)",
+        "work": "“Cafe verve is good for young people & also available to work from there !” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.1,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "suchali-s-artisan-bakehouse-sector-15",
+      "name": "Suchali's Artisan Bakehouse, Sector 15",
+      "area": "navi-mumbai",
+      "neighborhood": "Sector 15, CBD Belapur",
+      "address": "Shop 6, 7, 8, Progressive Sea Lounge, Sector 15, CBD-Belapur, Navi Mumbai",
+      "latitude": 19.122932,
+      "longitude": 72.991308,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Suchali%27s%20Artisan%20Bakehouse%2C%20Sector%2015%2C%20Shop%206%2C%207%2C%208%2C%20Progressive%20Sea%20Lounge%2C%20Sector%2015%2C%20CBD-Belapur%2C%20Navi%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Sector 15, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "tea-pea-cafe-haridas-nagar",
+      "name": "Tea Pea Cafe, Haridas Nagar",
+      "area": "malad-borivali",
+      "neighborhood": "Haridas Nagar, Borivali West",
+      "address": "Shop 2, Dama Villa, Kalpana Chawla Chowk, Haridas Nagar, Near Kora Kendra Grounds, Borivali West, Mumbai",
+      "latitude": 19.221954,
+      "longitude": 72.847564,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tea%20Pea%20Cafe%2C%20Haridas%20Nagar%2C%20Shop%202%2C%20Dama%20Villa%2C%20Kalpana%20Chawla%20Chowk%2C%20Haridas%20Nagar%2C%20Near%20Kora%20Kendra%20Grounds%2C%20Borivali%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Haridas Nagar. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“loved how quiet and cosy it was.” (district.in)",
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "coffee-king-dahisar-west",
+      "name": "Coffee King, Dahisar West",
+      "area": "malad-borivali",
+      "neighborhood": "Dahisar West",
+      "address": "Shop 2 & 3, Avirahi Homes, Dahisar West, Mumbai",
+      "latitude": 19.248875,
+      "longitude": 72.852959,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Coffee%20King%2C%20Dahisar%20West%2C%20Shop%202%20%26%203%2C%20Avirahi%20Homes%2C%20Dahisar%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Dahisar West, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "gosssip-corner-cafe-resto-kandarpada",
+      "name": "Gosssip Corner Cafe Resto, Kandarpada",
+      "area": "malad-borivali",
+      "neighborhood": "Kandarpada, Dahisar West",
+      "address": "4, 5, 103, Gagangiri Complex, Shiv Shakti Nagar, Kandarpada, New Link Road, Dahisar West, Mumbai",
+      "latitude": 19.253086,
+      "longitude": 72.852834,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Gosssip%20Corner%20Cafe%20Resto%2C%20Kandarpada%2C%204%2C%205%2C%20103%2C%20Gagangiri%20Complex%2C%20Shiv%20Shakti%20Nagar%2C%20Kandarpada%2C%20New%20Link%20Road%2C%20Dahisar%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Kandarpada, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "coffee-craft-new-link-road",
+      "name": "Coffee Craft, New Link Road",
+      "area": "malad-borivali",
+      "neighborhood": "New Link Road, Dahisar West",
+      "address": "Shop 6 and 7, Bhavdevi Compound, New Link Road, Dahisar West, Mumbai",
+      "latitude": 19.14188,
+      "longitude": 72.832956,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Coffee%20Craft%2C%20New%20Link%20Road%2C%20Shop%206%20and%207%2C%20Bhavdevi%20Compound%2C%20New%20Link%20Road%2C%20Dahisar%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in New Link Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "tkafe-vallabh-baug-lane",
+      "name": "Tkafe, Vallabh Baug Lane",
+      "area": "eastern-suburbs",
+      "neighborhood": "Vallabh Baug Lane, Ghatkopar East",
+      "address": "Shop 14 A/B, Kailash Plaza, Vallabh Baug Lane, Ghatkopar East, Mumbai",
+      "latitude": 19.077995,
+      "longitude": 72.912063,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tkafe%2C%20Vallabh%20Baug%20Lane%2C%20Shop%2014%20A%2FB%2C%20Kailash%20Plaza%2C%20Vallabh%20Baug%20Lane%2C%20Ghatkopar%20East%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Vallabh Baug Lane, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "i-cafe-reclamation",
+      "name": "I Café, Reclamation",
+      "area": "bandra",
+      "neighborhood": "Reclamation, Bandra West",
+      "address": "39, Ground Floor, A Wing, Mumbai Educational Trust, Opposite Lilavati Hospital, Reclamation, Bandra West, Mumbai",
+      "latitude": 19.059206,
+      "longitude": 72.829474,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=I%20Caf%C3%A9%2C%20Reclamation%2C%2039%2C%20Ground%20Floor%2C%20A%20Wing%2C%20Mumbai%20Educational%20Trust%2C%20Opposite%20Lilavati%20Hospital%2C%20Reclamation%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Reclamation. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.2,
+        "seating": 3.4,
+        "work": 2.8
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“The place was pretty calm ane chill!” (wanderlog.com)",
+        "seating": "“A compact little cafe tucked inside MET with good indoor and outdoor seating.” (wanderlog.com)",
+        "work": "“Nice place to study and just catch up on reading.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "wanderlog.com"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.1,
+      "images": [],
+      "menuUrl": null
     }
   ]
 }
