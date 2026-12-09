@@ -162,25 +162,48 @@ export default function HomePage() {
               <Link href="/about" className="wa-btn">How we score</Link>
             </div>
           </div>
-          <dl className="grid grid-cols-2 gap-3">
-            {[
-              { n: SCORED, l: "cafes scored" },
-              { n: UNSCORED, l: "listed, scoring in progress" },
-              { n: Object.keys(AREAS).length, l: "areas, Bandra to Navi Mumbai" },
-              { n: FACTORS.length, l: "weighted factors per cafe" },
-            ].map((s) => (
-              <div key={s.l} className="rounded-2xl border border-paper/12 bg-paper/[0.03] p-5">
-                <dt className="sr-only">{s.l}</dt>
-                <dd>
-                  <span className="font-display block text-[clamp(2rem,4vw,2.8rem)] font-medium leading-none tracking-tight">
-                    <NumberPop value={s.n} />
-                  </span>
-                  <span className="wa-mono mt-2 block text-paper/65">{s.l}</span>
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <div className="wa-fade rounded-2xl border border-paper/12 bg-paper/[0.03] p-6" style={{ animationDelay: "200ms" }}>
+            <p className="wa-mono text-paper/65">Top scored right now</p>
+            <ol className="mt-3">
+              {TOP.slice(0, 3).map((c) => {
+                const t = tier(c.workability);
+                return (
+                  <li key={c.slug} className="border-t border-paper/10 first:border-t-0">
+                    <Link href={`/mumbai/${c.slug}`} className="group flex items-center gap-3 py-3.5">
+                      <PinBadge color={t.color} />
+                      <span className="min-w-0 flex-1">
+                        <span className="font-display block truncate text-[17px] leading-snug transition-colors group-hover:text-accent-text">{c.name}</span>
+                        <span className="wa-mono block text-paper/65">{c.neighborhood}</span>
+                      </span>
+                      <span className="wa-mono rounded-full px-2.5 py-1 text-ink" style={{ background: t.color }}>{c.workability?.toFixed(1)}</span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ol>
+            <Link href="/mumbai" className="wa-mono mt-3 inline-block text-accent-text hover:text-paper">See all {SCORED} scored cafes on the map →</Link>
+          </div>
         </div>
+
+
+        <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-paper/12 bg-paper/12 sm:grid-cols-4">
+          {[
+            { n: SCORED, l: "cafes scored" },
+            { n: UNSCORED, l: "listed, scoring in progress" },
+            { n: Object.keys(AREAS).length, l: "areas, Bandra to Navi Mumbai" },
+            { n: FACTORS.length, l: "weighted factors per cafe" },
+          ].map((s) => (
+            <div key={s.l} className="bg-ink p-5">
+              <dt className="sr-only">{s.l}</dt>
+              <dd>
+                <span className="font-display block text-[clamp(1.8rem,3.6vw,2.5rem)] font-medium leading-none tracking-tight">
+                  <NumberPop value={s.n} />
+                </span>
+                <span className="wa-mono mt-2 block text-paper/65">{s.l}</span>
+              </dd>
+            </div>
+          ))}
+        </dl>
 
         {/* Straight after the pitch, because "where can I plug in" is the
             question people actually arrive with, not "which suburb". */}
@@ -205,7 +228,37 @@ export default function HomePage() {
           </div>
         </div>
 
-        <p className="wa-mono mb-4 mt-12 text-paper/65">Explore by area</p>
+        <Reveal className="mt-16">
+          <div className="grid gap-8 lg:grid-cols-[1fr_1.3fr] lg:gap-14">
+            <div>
+              <p className="wa-mono text-accent-text">How a cafe gets its score</p>
+              <h2 className="font-display mt-3 text-[clamp(1.6rem,3.4vw,2.3rem)] font-medium leading-[1.1] tracking-tight">
+                {FACTORS.length} questions, weighted by what matters on a laptop day.
+              </h2>
+              <p className="mt-4 max-w-md text-[15px] leading-relaxed text-paper/70">
+                Power and Wi-Fi carry the most weight, because they decide whether you can work at all. A cafe
+                without enough published evidence is left unscored rather than guessed.
+              </p>
+              <Link href="/about" className="wa-btn mt-6">Read the full method</Link>
+            </div>
+            <ul className="grid gap-x-8 sm:grid-cols-2">
+              {FACTORS.map((fa) => (
+                <li key={fa.key} className="border-t border-paper/10 py-3">
+                  <div className="flex items-baseline justify-between gap-3">
+                    <span className="font-display text-[16px]">{fa.label}</span>
+                    <span className="wa-mono text-paper/65">{fa.weight}%</span>
+                  </div>
+                  <div className="mt-2 h-1 rounded-full bg-paper/10" aria-hidden="true">
+                    <div className="h-full rounded-full bg-accent" style={{ width: `${(fa.weight / FACTORS[0].weight) * 100}%` }} />
+                  </div>
+                  <p className="mt-2 text-[13px] leading-relaxed text-paper/65">{fa.question}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
+
+        <p className="wa-mono mb-4 mt-16 text-paper/65">Explore by area</p>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {(Object.values(AREAS)).map((area, i) => {
             const areaCafes = cafesByArea(area.slug);
@@ -361,6 +414,21 @@ export default function HomePage() {
                 <p className="pb-5 pr-6 text-[15px] leading-relaxed text-paper/65">{f.a}</p>
               </details>
             ))}
+          </div>
+        </Reveal>
+
+        <Reveal className="mt-16 pb-6">
+          <div className="rounded-3xl border border-accent/30 bg-accent/[0.07] px-6 py-10 text-center sm:px-12 sm:py-14">
+            <h2 className="font-display mx-auto max-w-xl text-[clamp(1.7rem,3.8vw,2.6rem)] font-medium leading-[1.08] tracking-tight">
+              Find a table with a plug, before you leave the house.
+            </h2>
+            <p className="mx-auto mt-4 max-w-lg text-[15px] leading-relaxed text-paper/70">
+              {SCORED} scored cafes across {Object.keys(AREAS).length} areas, every finding cited. Know of one we are missing?
+            </p>
+            <div className="mt-7 flex flex-wrap items-center justify-center gap-2.5">
+              <Link href="/mumbai" className="wa-btn wa-btn--solid !bg-paper !text-ink">Open the map</Link>
+              <Link href="/submit" className="wa-btn">Suggest a cafe</Link>
+            </div>
           </div>
         </Reveal>
       </div>
