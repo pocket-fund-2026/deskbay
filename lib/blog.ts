@@ -9,6 +9,14 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "new-cafes-in-mumbai-to-work-from-december-2026",
+    title: "30 new Mumbai cafes to work from (December 2026)",
+    description:
+      "30 cafes just joined the map. The best-scored for work, what has been written about their wifi, noise and seating, and which still lack evidence.",
+    date: "2026-12-10",
+    readingTime: "5 min read",
+  },
+  {
     slug: "15-best-cafes-to-work-from-in-mumbai",
     title: "The 15 best cafes to work from in Mumbai right now",
     description:
