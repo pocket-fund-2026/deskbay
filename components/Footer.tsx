@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { AREAS } from "@/lib/cafes";
 import Logo, { Wordmark } from "@/components/Logo";
+import Subscribe from "@/components/Subscribe";
 
 export default function Footer() {
   return (
@@ -68,6 +69,8 @@ export default function Footer() {
           </nav>
         </div>
       </div>
+
+      <Subscribe />
 
       <div className="wa-mono mx-auto mt-9 flex max-w-6xl flex-wrap items-center justify-between gap-3 border-t border-paper/10 pt-5 text-paper/65">
         <span>© 2026 Bombay Cafe Map</span>

@@ -52,7 +52,7 @@ export default function PrivacyPage() {
         <h1 className="font-display mt-6 text-[clamp(1.7rem,4vw,2.3rem)] font-medium leading-tight">
           Privacy Policy
         </h1>
-        <p className="wa-mono mt-2 text-paper/65">Last updated 15 September 2026</p>
+        <p className="wa-mono mt-2 text-paper/65">Last updated 10 December 2026</p>
 
         <p className="mt-5 text-[15px] leading-relaxed text-paper/75">
           Bombay Cafe Map is a small, independently run site. This page lists everything the
@@ -95,6 +95,15 @@ export default function PrivacyPage() {
             address in case we have follow-up questions. That email is stored only to review
             the submission and is never published or used for anything else. Leaving it blank
             doesn&apos;t affect whether the cafe gets added.
+          </p>
+        </Section>
+
+        <Section title="Weekly email">
+          <p>
+            If you subscribe, your email address is stored in our newsletter tool and sent
+            through Amazon&apos;s email service. It records whether emails are delivered, opened
+            and clicked. It is used only for this newsletter, and every email has an
+            unsubscribe link.
           </p>
         </Section>
 
