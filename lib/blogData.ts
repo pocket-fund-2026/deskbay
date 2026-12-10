@@ -15,4 +15,4 @@ export const countByArea = (cafes: Cafe[]) =>
     .map((a) => ({ area: a, n: cafes.filter((c) => c.area === a.slug).length }))
     .sort((a, b) => b.n - a.n);
 
-export const DATA_AS_OF = "7 December 2026";
+export const DATA_AS_OF = "10 December 2026";

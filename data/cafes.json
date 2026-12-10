@@ -21932,13 +21932,13 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Gosssip%20Corner%20Cafe%20Resto%2C%20Kandarpada%2C%204%2C%205%2C%20103%2C%20Gagangiri%20Complex%2C%20Shiv%20Shakti%20Nagar%2C%20Kandarpada%2C%20New%20Link%20Road%2C%20Dahisar%20West%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in Kandarpada, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Kandarpada. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": 2.2,
         "work": null
       },
       "attrs": {
@@ -21946,7 +21946,7 @@
         "charging": null,
         "chargingNote": null,
         "noise": null,
-        "seating": null,
+        "seating": "Limited",
         "seatingStyles": null,
         "stay": null,
         "peakCrowd": null,
@@ -21956,7 +21956,7 @@
         "wifi": null,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": "“the seating area felt slightly congested, which affected the overall comfort.” (district.in)",
         "work": null
       },
       "toggles": [],
@@ -21964,7 +21964,7 @@
       "sources": [
         "district.in"
       ],
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-10",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -21983,42 +21983,43 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Coffee%20Craft%2C%20New%20Link%20Road%2C%20Shop%206%20and%207%2C%20Bhavdevi%20Compound%2C%20New%20Link%20Road%2C%20Dahisar%20West%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in New Link Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in New Link Road. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
-        "wifi": null,
+        "wifi": 3.4,
         "charging": null,
         "quiet": null,
-        "seating": null,
-        "work": null
+        "seating": 3.3,
+        "work": 3.4
       },
       "attrs": {
-        "wifi": null,
+        "wifi": "Reported",
         "charging": null,
         "chargingNote": null,
         "noise": null,
-        "seating": null,
+        "seating": "Some tables",
         "seatingStyles": null,
-        "stay": null,
+        "stay": "long",
         "peakCrowd": null,
         "avgFoodCost": null
       },
       "evidence": {
-        "wifi": null,
+        "wifi": "“Cozy Place Good Wifi Perfect Place” (district.in)",
         "charging": null,
         "quiet": null,
-        "seating": null,
-        "work": null
+        "seating": "“Comfy Cozy place where u can chit chat with your Friends.” (district.in)",
+        "work": "“❖Indoor seating ❖Outdoor seating ❖Work friendly” (district.in)"
       },
       "toggles": [],
       "tags": [],
       "sources": [
-        "district.in"
+        "district.in",
+        "magicpin.in"
       ],
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-10",
       "publicRating": null,
       "synthesis": null,
-      "workability": null,
+      "workability": 3.4,
       "images": [],
       "menuUrl": null
     },
@@ -22034,39 +22035,40 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tkafe%2C%20Vallabh%20Baug%20Lane%2C%20Shop%2014%20A%2FB%2C%20Kailash%20Plaza%2C%20Vallabh%20Baug%20Lane%2C%20Ghatkopar%20East%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in Vallabh Baug Lane, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Vallabh Baug Lane. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
-        "wifi": null,
+        "wifi": 3,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": 3.1,
         "work": null
       },
       "attrs": {
-        "wifi": null,
+        "wifi": "Reported",
         "charging": null,
         "chargingNote": null,
         "noise": null,
-        "seating": null,
+        "seating": "Some tables",
         "seatingStyles": null,
         "stay": null,
         "peakCrowd": null,
         "avgFoodCost": null
       },
       "evidence": {
-        "wifi": null,
+        "wifi": "“Reservation available Free wifi SwiggyPay accepted” (swiggy.com)",
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": "“Aesthetic interiors, cozy vibes, and food that’s totally worth the hype.” (district.in)",
         "work": null
       },
       "toggles": [],
       "tags": [],
       "sources": [
-        "district.in"
+        "district.in",
+        "swiggy.com"
       ],
-      "lastVerifiedAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-10",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -22122,6 +22124,525 @@
       "publicRating": null,
       "synthesis": null,
       "workability": 3.1,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "breve-bakery-bandstand",
+      "name": "Brevé Bakery, Bandstand",
+      "area": "bandra",
+      "neighborhood": "Bandstand, Bandra West",
+      "address": "Shop 12, Pearl Haven Apartments, St Sebastian Colony, Mount Mary, Chapel Road, Bandstand, Bandra West, Mumbai",
+      "latitude": 19.050456,
+      "longitude": 72.821861,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Brev%C3%A9%20Bakery%2C%20Bandstand%2C%20Shop%2012%2C%20Pearl%20Haven%20Apartments%2C%20St%20Sebastian%20Colony%2C%20Mount%20Mary%2C%20Chapel%20Road%2C%20Bandstand%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Bandstand. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": 3
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": "“❖Indoor seating ❖Outdoor seating ❖Work friendly” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "zaro-bakehouse-linking-road",
+      "name": "Zaro Bakehouse, Linking Road",
+      "area": "bandra",
+      "neighborhood": "Linking Road, Bandra West",
+      "address": "Shop 10, Plot 407, Shiv Darshan, Pali Market, Near Noble Medical, Linking Road, Bandra West, Mumbai",
+      "latitude": 19.071062,
+      "longitude": 72.833912,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Zaro%20Bakehouse%2C%20Linking%20Road%2C%20Shop%2010%2C%20Plot%20407%2C%20Shiv%20Darshan%2C%20Pali%20Market%2C%20Near%20Noble%20Medical%2C%20Linking%20Road%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Linking Road. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“Reservation available Free wifi SwiggyPay accepted” (swiggy.com)",
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "swiggy.com"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "bbrwn-cafe-versova",
+      "name": "BBRWN Cafe, Versova",
+      "area": "andheri-juhu",
+      "neighborhood": "Versova, Andheri West",
+      "address": "Shop G-12, Hubtown Premier, Mudran, Kamgar Nagar, Versova, Andheri West, Mumbai",
+      "latitude": 19.130552,
+      "longitude": 72.821577,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=BBRWN%20Cafe%2C%20Versova%2C%20Shop%20G-12%2C%20Hubtown%20Premier%2C%20Mudran%2C%20Kamgar%20Nagar%2C%20Versova%2C%20Andheri%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Versova. Published evidence covers 4 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 3.3,
+        "work": 3.2
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“❖Kid-friendly ❖Wi-Fi available” (district.in)",
+        "charging": null,
+        "quiet": "“A quiet & cozy cafe if you want to chill after work.” (district.in)",
+        "seating": "“The place has the cutest Christmas setup with beautiful festive decor, cosy corners and such a warm vibe.” (district.in)",
+        "work": "“❖Indoor seating ❖Work friendly ❖Lounge seating” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.2,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "ink-n-brew-versova",
+      "name": "Ink n Brew, Versova",
+      "area": "andheri-juhu",
+      "neighborhood": "Versova, Andheri West",
+      "address": "Shop 3, Picnic Cottage, JP Road, Versova, Andheri West, Mumbai",
+      "latitude": 19.13658,
+      "longitude": 72.812077,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ink%20n%20Brew%2C%20Versova%2C%20Shop%203%2C%20Picnic%20Cottage%2C%20JP%20Road%2C%20Versova%2C%20Andheri%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Versova. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 2.8,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“A small cafe with indoor and outdoor seating, a mezzanine floor for vinyl records” (platform-mag.com)",
+        "work": "“The aesthetic vibes of this cafe will make you want to sit there for hours” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "platform-mag.com"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "solhaus-coffee-borivali-east",
+      "name": "Solhaus Coffee, Borivali East",
+      "area": "malad-borivali",
+      "neighborhood": "Borivali East",
+      "address": "Shop 1, Om Hemgiri CHS, Shantivan Complex Colony, Sant Dnyaneshwar Road, Borivali East, Mumbai",
+      "latitude": 19.226723,
+      "longitude": 72.861933,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Solhaus%20Coffee%2C%20Borivali%20East%2C%20Shop%201%2C%20Om%20Hemgiri%20CHS%2C%20Shantivan%20Complex%20Colony%2C%20Sant%20Dnyaneshwar%20Road%2C%20Borivali%20East%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Borivali East. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.2,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“The whole place is soo cozy and perfect for chill hangout with friends.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-brew-cafe-thakur-village",
+      "name": "The Brew Cafe, Thakur Village",
+      "area": "malad-borivali",
+      "neighborhood": "Thakur Village, Kandivali East",
+      "address": "Shop-1, Viceroy Court, Thakur Village, Kandivali East, Mumbai",
+      "latitude": 19.209719,
+      "longitude": 72.875925,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Brew%20Cafe%2C%20Thakur%20Village%2C%20Shop-1%2C%20Viceroy%20Court%2C%20Thakur%20Village%2C%20Kandivali%20East%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Thakur Village. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.3,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“The atmosphere is warm and inviting, with comfortable seating and a friendly staff.” (magicpin.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "magicpin.in"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-java-malad-east",
+      "name": "Cafe Java, Malad East",
+      "area": "malad-borivali",
+      "neighborhood": "Malad East",
+      "address": "Shop 2, Valibhai Aliji Chawl, Near Central Bank of India, Malad East, Mumbai",
+      "latitude": 19.186022,
+      "longitude": 72.856318,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Java%2C%20Malad%20East%2C%20Shop%202%2C%20Valibhai%20Aliji%20Chawl%2C%20Near%20Central%20Bank%20of%20India%2C%20Malad%20East%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Malad East. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 3.2,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“a good place to munch a bite or have a some quiet and peaceful time.” (district.in)",
+        "seating": "“Cosy and comfortable place to hang out.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "javaphile-worli-koliwada",
+      "name": "Javaphile, Worli Koliwada",
+      "area": "central-mumbai",
+      "neighborhood": "Worli Koliwada, Worli",
+      "address": "Khan Abdul Gaffar Khan Road, near Worli, Koliwada, Worli",
+      "latitude": 19.021561,
+      "longitude": 72.817356,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Javaphile%2C%20Worli%20Koliwada%2C%20Khan%20Abdul%20Gaffar%20Khan%20Road%2C%20near%20Worli%2C%20Koliwada%2C%20Worli",
+      "openingHours": null,
+      "editorialNote": "A cafe in Worli Koliwada. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.2,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“feels calm by design—serene, considered, and arriving at just the right moment.” (cosmopolitan.in)",
+        "seating": "“Loved the warm lighting and comfortable seating.” (district.in)",
+        "work": "“extended work sessions that stretch well into the afternoon” (travellersworldonline.com)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "thelabmagofficial.com",
+        "cosmopolitan.in",
+        "district.in",
+        "travellersworldonline.com"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.3,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "toise-coffee-roastery-brewstudio-worli",
+      "name": "Toise Coffee Roastery + Brewstudio, Worli",
+      "area": "central-mumbai",
+      "neighborhood": "Worli",
+      "address": "263, Shop 1, Madhu Hans Building, Annie Besant Road, Worli, Mumbai",
+      "latitude": 19.012563,
+      "longitude": 72.821904,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Toise%20Coffee%20Roastery%20%2B%20Brewstudio%2C%20Worli%2C%20263%2C%20Shop%201%2C%20Madhu%20Hans%20Building%2C%20Annie%20Besant%20Road%2C%20Worli%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Worli. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3.4,
+        "charging": null,
+        "quiet": null,
+        "seating": 3,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“The interior offers comfortable seating and free Wi-Fi, making it popular for solo dining and working on laptops.” (spinach.guide)",
+        "charging": null,
+        "quiet": null,
+        "seating": "“They’ve got a comfortable seating with some banging food options.” (happycow.net)",
+        "work": "“Enjoy the free Wi-Fi and comfortable seating ideal for working on a laptop.” (spinach.guide)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "spinach.guide",
+        "happycow.net",
+        "thearchitectsdiary.com"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.3,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "brew-haus-cafe-dadar-west",
+      "name": "Brew Haus Cafe, Dadar West",
+      "area": "central-mumbai",
+      "neighborhood": "Dadar West",
+      "address": "Shop 2, Bhavani Shankar Road, Dadar West, Mumbai",
+      "latitude": 19.023889,
+      "longitude": 72.838224,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Brew%20Haus%20Cafe%2C%20Dadar%20West%2C%20Shop%202%2C%20Bhavani%20Shankar%20Road%2C%20Dadar%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Dadar West. Published evidence covers 4 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3,
+        "charging": null,
+        "quiet": 2,
+        "seating": 1.5,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Loud",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“On weekdays from 12:00-3:00pm for just ₹299, you get a cup of brewed coffee, a Fresh Croissant and Free Wi-Fi.” (district.in)",
+        "charging": null,
+        "quiet": "“When we reached, the café was crowded.” (district.in)",
+        "seating": "“The table was wobbly and uncomfortable chairs.” (district.in)",
+        "work": "“They have special offer going on for people who love to work from cafe.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-10",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 2.5,
       "images": [],
       "menuUrl": null
     }
