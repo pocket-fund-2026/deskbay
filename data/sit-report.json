@@ -1,1 +1,60 @@
-[]
+[
+ {
+  "no": 1,
+  "slug": "best-work-cafes-in-mumbai-sit-report-no-1",
+  "date": "2026-12-11",
+  "title": "The best work cafes in Mumbai: Sit Report No. 1",
+  "topic": "best-of",
+  "description": "The best work cafes in Mumbai: 6 top picks ranked by overall work score, from 341 scored Mumbai cafes. Sit Report No. 1, 11 Dec 2026.",
+  "answer": "Bombay Coffee House in Waterfield Road leads Sit Report No. 1: The best work cafes in Mumbai, with a work score of 4.0/5. It tops 6 picks chosen from 341 qualifying Mumbai cafes and ranked from published, cited evidence (data as of 11 Dec 2026).",
+  "heroAlt": "A sunrise over the Bombay skyline with a steaming cup of coffee",
+  "cafes": [
+   {
+    "slug": "bombay-coffee-house-waterfield-road",
+    "note": "Open 9am to midnight with well-corroborated fast wifi and reviewers reporting one-to-four-hour laptop sessions; no source mentions outlets, and noise reports are mixed."
+   },
+   {
+    "slug": "earth-cafe-bkc-g-block",
+    "note": "A vegan-leaning cafe serving smoothie bowls, avocado toast and Korean-inspired dishes."
+   },
+   {
+    "slug": "records-coffee-by-veranda-pali-hill",
+    "note": "One of the rare Bandra cafes with an actual co-working corner built in — reliable for a full work session."
+   },
+   {
+    "slug": "third-wave-coffee-linking-road-bandra",
+    "note": "A dependable chain work-cafe on Linking Road when you don't want to gamble on an independent spot's wifi."
+   },
+   {
+    "slug": "love-and-latte-lokhandwala",
+    "note": "One of the few Lokhandwala cafes explicitly built for remote workers rather than just tolerating them."
+   },
+   {
+    "slug": "tim-hortons-lokhandwala",
+    "note": "A predictable, high-capacity chain option in Lokhandwala when you just need a reliable table."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which Mumbai cafe is best for working overall?",
+    "a": "Bombay Coffee House in Waterfield Road ranks first in this edition with a work score of 4.0/5, followed by Earth Cafe @ BKC and records.coffee by Veranda."
+   },
+   {
+    "q": "How are these cafes ranked?",
+    "a": "Cafes are scored on a nine-factor workability model built from published evidence, led by power, wifi, seating and long-stay policy, and every finding is cited on the cafe's page. This list is ranked by overall work score."
+   },
+   {
+    "q": "How often is this list updated?",
+    "a": "A new Sit Report theme is published every Thursday, and scores update as new evidence is verified."
+   },
+   {
+    "q": "How can I get the Sit Report by email?",
+    "a": "Subscribe for free at bombaycafemap.com/sit-report. Every edition is also published on the Bombay Cafe Map blog."
+   }
+  ],
+  "guide": {
+   "slug": "15-best-cafes-to-work-from-in-mumbai",
+   "label": "The best work cafes in Mumbai: the full guide"
+  }
+ }
+]
