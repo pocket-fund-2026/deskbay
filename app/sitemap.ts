@@ -40,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...cafeUrls,
     { url: `${BASE}/collections`, changeFrequency: "weekly", priority: 0.8 },
     ...collectionUrls,
+    { url: `${BASE}/sit-report`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE}/blog`, changeFrequency: "weekly", priority: 0.5 },
     ...blogUrls,
     { url: `${BASE}/about`, changeFrequency: "monthly", priority: 0.4 },

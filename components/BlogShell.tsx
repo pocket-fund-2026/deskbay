@@ -4,6 +4,7 @@ import { getPost } from "@/lib/blog";
 import CoffeeHero from "@/components/CoffeeHero";
 import ReadingProgress from "@/components/ReadingProgress";
 import ThemeToggle from "@/components/ThemeToggle";
+import Subscribe from "@/components/Subscribe";
 
 const SITE_URL = "https://bombaycafemap.com";
 
@@ -52,6 +53,7 @@ export default function BlogShell({
   answer,
   faqs,
   sources,
+  hero = true,
   children,
 }: {
   slug: string;
@@ -59,6 +61,8 @@ export default function BlogShell({
   answer: string;
   faqs: Faq[];
   sources: Source[];
+  /** Set false when the page brings its own hero image. */
+  hero?: boolean;
   children: React.ReactNode;
 }) {
   const post = getPost(slug)!;
@@ -104,9 +108,11 @@ export default function BlogShell({
           {post.date} · {post.readingTime}
         </p>
         <h1 className="font-display mt-2 text-[clamp(1.8rem,4vw,2.4rem)] font-medium leading-tight">{post.title}</h1>
-        <div className="mt-6">
-          <CoffeeHero />
-        </div>
+        {hero && (
+          <div className="mt-6">
+            <CoffeeHero />
+          </div>
+        )}
         <p className="mt-5 text-[15px] leading-relaxed text-paper/75">{answer}</p>
         {children}
         <h2 className="font-display mt-9 text-[20px] font-medium tracking-tight">Frequently asked questions</h2>
@@ -130,6 +136,7 @@ export default function BlogShell({
             ))}
           </ul>
         </div>
+        <Subscribe />
       </div>
     </main>
   );

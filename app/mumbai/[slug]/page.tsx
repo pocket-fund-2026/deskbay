@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import Subscribe from "@/components/Subscribe";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { AREAS, CAFES, getCafe, isIndexable, nearbyCafes } from "@/lib/cafes";
@@ -496,6 +497,8 @@ export default async function CafePage({ params }: { params: Promise<{ slug: str
             </div>
           </div>
         )}
+
+        <Subscribe />
 
         <Link href="/mumbai" className="wa-btn wa-btn--solid mt-10 !bg-paper !text-ink">
           ← All cafes

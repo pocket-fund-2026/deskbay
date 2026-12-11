@@ -44,6 +44,9 @@ ${factorLines}
 ## Areas
 ${areaLines}
 
+## Newsletter
+- The Sit Report: a free weekly email (and blog post) with a new Mumbai cafe theme each Thursday, ranked for working from wifi, power, noise and seating. Every edition is archived as a blog post. https://bombaycafemap.com/sit-report
+
 ## Guides (data-derived, each states its method and date)
 ${guideLines}
 

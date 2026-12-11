@@ -220,6 +220,9 @@ export default function MumbaiScreen({
             <Link href="/collections" className="wa-mono -my-2 py-2 text-paper/65 hover:text-paper">
               Lists
             </Link>
+            <Link href="/sit-report" className="wa-mono -my-2 hidden py-2 text-paper/65 hover:text-paper md:block">
+              Newsletter
+            </Link>
             <Link href="/blog" className="wa-mono -my-2 hidden py-2 text-paper/65 hover:text-paper md:block">
               Blog
             </Link>

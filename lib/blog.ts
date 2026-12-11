@@ -1,3 +1,5 @@
+import { EDITION_POSTS } from "@/lib/sitReport";
+
 export type BlogPost = {
   slug: string;
   title: string;
@@ -7,7 +9,7 @@ export type BlogPost = {
   readingTime: string;
 };
 
-export const BLOG_POSTS: BlogPost[] = [
+const HAND_POSTS: BlogPost[] = [
   {
     slug: "new-cafes-in-mumbai-to-work-from-december-2026",
     title: "30 new Mumbai cafes to work from (December 2026)",
@@ -202,6 +204,9 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: "3 min read",
   },
 ];
+
+// Sit Report editions are blog posts too, so the index, sitemap and llms.txt pick them up.
+export const BLOG_POSTS: BlogPost[] = [...HAND_POSTS, ...EDITION_POSTS];
 
 export function getPost(slug: string) {
   return BLOG_POSTS.find((p) => p.slug === slug);
