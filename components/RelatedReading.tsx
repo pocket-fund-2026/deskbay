@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BLOG_POSTS } from "@/lib/blog";
+import { ALL_POSTS } from "@/lib/blog";
 import { COLLECTIONS, collectionCount } from "@/lib/collections";
 
 const LISTS = ["wifi-for-calls", "plug-points", "no-time-limit"];
@@ -7,7 +7,7 @@ const LISTS = ["wifi-for-calls", "plug-points", "no-time-limit"];
 /** Internal links at the end of a work-cafe guide: shortlists first, then sibling guides. */
 export default function RelatedReading({ currentSlug }: { currentSlug: string }) {
   const lists = COLLECTIONS.filter((c) => LISTS.includes(c.slug));
-  const guides = BLOG_POSTS.filter(
+  const guides = ALL_POSTS.filter(
     (p) => p.slug !== currentSlug && (p.slug.startsWith("best-cafes") || p.slug.startsWith("15-best")),
   ).slice(0, 5);
   return (

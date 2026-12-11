@@ -9,7 +9,7 @@ import Logo, { Wordmark } from "@/components/Logo";
 import { Ripple, TheLine } from "@/components/Brandmarks";
 import Footer from "@/components/Footer";
 import { COLLECTIONS, collectionCount } from "@/lib/collections";
-import { BLOG_POSTS } from "@/lib/blog";
+import { ALL_POSTS } from "@/lib/blog";
 import Reveal from "@/components/Reveal";
 import ReelStrip from "@/components/ReelStrip";
 import areaPhotos from "@/data/areaPhotos.json";
@@ -345,7 +345,7 @@ export default function HomePage() {
         <Reveal className="mt-12">
           <h2 className="wa-mono mb-4 text-paper/65">From the blog</h2>
           <div className="grid gap-3 sm:grid-cols-3">
-            {[...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6).map((post) => (
+            {[...ALL_POSTS].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6).map((post) => (
               <Link key={post.slug} href={`/blog/${post.slug}`} className="block rounded-xl border border-paper/12 p-4 transition-colors hover:bg-paper/[0.04]">
                 <p className="font-display text-[15px] font-medium leading-snug">{post.title}</p>
                 <p className="mt-2 line-clamp-2 text-[13px] leading-relaxed text-paper/65">{post.description}</p>

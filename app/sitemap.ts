@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { AREAS, CAFES, isIndexable } from "@/lib/cafes";
-import { BLOG_POSTS } from "@/lib/blog";
+import { ALL_POSTS } from "@/lib/blog";
 import { COLLECTIONS } from "@/lib/collections";
 
 const BASE = "https://bombaycafemap.com";
@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const blogUrls = BLOG_POSTS.map((p) => ({
+  const blogUrls = ALL_POSTS.map((p) => ({
     url: `${BASE}/blog/${p.slug}`,
     lastModified: p.lastUpdated ?? p.date,
     changeFrequency: "monthly" as const,

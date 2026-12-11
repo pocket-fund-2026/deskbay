@@ -9,7 +9,7 @@ export type BlogPost = {
   readingTime: string;
 };
 
-const HAND_POSTS: BlogPost[] = [
+export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "new-cafes-in-mumbai-to-work-from-december-2026",
     title: "30 new Mumbai cafes to work from (December 2026)",
@@ -205,9 +205,9 @@ const HAND_POSTS: BlogPost[] = [
   },
 ];
 
-// Sit Report editions are blog posts too, so the index, sitemap and llms.txt pick them up.
-export const BLOG_POSTS: BlogPost[] = [...HAND_POSTS, ...EDITION_POSTS];
+// Hand-written posts (BLOG_POSTS, which the dashboard publisher edits) plus Sit Report editions. Read this, not BLOG_POSTS.
+export const ALL_POSTS: BlogPost[] = [...BLOG_POSTS, ...EDITION_POSTS];
 
 export function getPost(slug: string) {
-  return BLOG_POSTS.find((p) => p.slug === slug);
+  return ALL_POSTS.find((p) => p.slug === slug);
 }

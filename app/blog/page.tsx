@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { BLOG_POSTS } from "@/lib/blog";
+import { ALL_POSTS } from "@/lib/blog";
 import CoffeeHero from "@/components/CoffeeHero";
 import ThemeToggle from "@/components/ThemeToggle";
 
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
 };
 
-const POSTS = BLOG_POSTS.map((p, i) => ({ p, i }))
+const POSTS = ALL_POSTS.map((p, i) => ({ p, i }))
   .sort((a, b) => b.p.date.localeCompare(a.p.date) || b.i - a.i)
   .map(({ p }) => p);
 

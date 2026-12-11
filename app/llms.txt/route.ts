@@ -1,4 +1,4 @@
-import { BLOG_POSTS } from "@/lib/blog";
+import { ALL_POSTS } from "@/lib/blog";
 import { COLLECTIONS } from "@/lib/collections";
 import { AREAS, CAFES, FACTORS } from "@/lib/cafes";
 
@@ -21,7 +21,7 @@ export function GET() {
     .map((a) => `- ${a.name} (${a.slug}): /mumbai?area=${a.slug}`)
     .join("\n");
 
-  const guideLines = BLOG_POSTS.map((p) => `- ${p.title}: ${p.description} https://bombaycafemap.com/blog/${p.slug}`).join("\n");
+  const guideLines = ALL_POSTS.map((p) => `- ${p.title}: ${p.description} https://bombaycafemap.com/blog/${p.slug}`).join("\n");
   const collectionLines = COLLECTIONS.map((c) => `- ${c.title}: ${c.description} https://bombaycafemap.com/collections/${c.slug}`).join("\n");
 
   const body = `# Bombay Cafe Map
