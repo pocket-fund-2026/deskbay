@@ -84,7 +84,7 @@ export default function Subscribe() {
   }
 
   return (
-    <div className={`${pixel.variable} px-wrap mx-auto mt-9 max-w-6xl`}>
+    <div className={`${pixel.variable} px-wrap mx-auto mt-5 max-w-6xl`}>
       <section className="px-card" data-state={state} aria-labelledby="px-title">
         <div className="px-scene">
           <div className="px-cupbox"><Cup state={state} level={level} /></div>
