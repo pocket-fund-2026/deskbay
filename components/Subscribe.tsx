@@ -84,7 +84,7 @@ export default function Subscribe() {
   }
 
   return (
-    <div className={`${pixel.variable} px-wrap mx-auto mt-5 max-w-6xl`}>
+    <div className={`${pixel.variable} px-wrap mx-auto mt-10 max-w-6xl`}>
       <section className="px-card" data-state={state} aria-labelledby="px-title">
         <div className="px-scene">
           <div className="px-cupbox"><Cup state={state} level={level} /></div>
@@ -106,17 +106,21 @@ export default function Subscribe() {
             <>
               <h2 id="px-title" className="px-title">A weekly cup of Mumbai cafes</h2>
               <p className="px-text">One new theme every week: where the wifi holds up, the quietest corners, old Bombay hideouts. Free, and you can leave any time.</p>
-              <form onSubmit={submit} className="px-form">
-                <label htmlFor="px-email" className="sr-only">Email address</label>
-                <input id="px-email" type="email" name="email" required autoComplete="email" placeholder="you@email.com" className="px-input"
-                  onChange={(e) => { setLen(e.target.value.length); if (state === "error") setState("idle"); }} disabled={state === "sending"} />
-                <input name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-                <button disabled={state === "sending"} className="px-btn">{state === "sending" ? "Pouring..." : state === "error" ? "Try again" : "Fill my cup"}</button>
-              </form>
-              <p role="alert" className="px-err">{state === "error" ? `Oops, spilled! ${error}` : ""}</p>
             </>
           )}
         </div>
+        {state !== "done" && (
+          <div className="px-action">
+              <form onSubmit={submit} className="px-form">
+              <label htmlFor="px-email" className="sr-only">Email address</label>
+              <input id="px-email" type="email" name="email" required autoComplete="email" placeholder="you@email.com" className="px-input"
+                onChange={(e) => { setLen(e.target.value.length); if (state === "error") setState("idle"); }} disabled={state === "sending"} />
+              <input name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+              <button disabled={state === "sending"} className="px-btn">{state === "sending" ? "Pouring..." : state === "error" ? "Try again" : "Fill my cup"}</button>
+            </form>
+            <p role="alert" className="px-err">{state === "error" ? `Oops, spilled! ${error}` : ""}</p>
+          </div>
+        )}
       </section>
     </div>
   );

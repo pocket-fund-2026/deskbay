@@ -462,7 +462,7 @@ body {
    reads the same in light and dark. Every animation uses steps() to keep the frames chunky. ---- */
 .px-wrap { padding-right: 10px; }
 .px-card {
-  position: relative; display: grid; grid-template-columns: 110px 1fr; gap: 18px; align-items: center;
+  position: relative; display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 14px 24px; align-items: center;
   background: #2b1810; color: #f7efe0; padding: 16px 20px;
   box-shadow: 0 -4px 0 0 #f7efe0, 0 4px 0 0 #f7efe0, -4px 0 0 0 #f7efe0, 4px 0 0 0 #f7efe0, 12px 12px 0 0 #b5651d;
   animation: px-in .5s steps(5) both;
@@ -490,7 +490,9 @@ body {
 .px-bean { position: absolute; width: 15px; margin: -9px 0 0 -7px; animation: px-pop 1.5s steps(12) var(--d) both; }
 .px-heart { position: absolute; width: 21px; margin: -30px 0 0 -10px; left: var(--x); animation: px-float 1.9s steps(10) var(--d) both; }
 .px-beanSvg, .px-heartSvg { display: block; width: 100%; height: auto; }
-.px-form { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; max-width: 470px; }
+.px-form { display: flex; flex-wrap: wrap; gap: 12px; }
+.px-card[data-state="done"] .px-copy { grid-column: 2 / -1; }
+@media (min-width: 900px) { .px-card { grid-template-columns: 110px minmax(0, 1fr) minmax(300px, 440px); } }
 .px-input {
   flex: 1 1 190px; min-width: 0; padding: 10px 14px; border: 0; background: #17100b; color: #f7efe0; caret-color: #d98c4a;
   font: 15px var(--font-plex-mono), ui-monospace, monospace;
@@ -518,6 +520,33 @@ body {
 @keyframes px-jump { 0% { transform: translateY(0); } 30% { transform: translateY(-22px); } 55% { transform: translateY(0); } 72% { transform: translateY(-9px); } 100% { transform: translateY(0); } }
 @keyframes px-pop { 0% { transform: translate(0, 0); opacity: 1; } 45% { transform: translate(var(--x), var(--y)); opacity: 1; } 100% { transform: translate(var(--x), calc(var(--y) + 140px)); opacity: 0; } }
 @keyframes px-float { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(-120px); opacity: 0; } }
-@media (max-width: 560px) { .px-card { grid-template-columns: 1fr; gap: 8px; padding: 16px; } .px-title { font-size: 19px; } }
+@media (max-width: 560px) { .px-card { grid-template-columns: 1fr; gap: 8px; padding: 16px; } .px-card[data-state="done"] .px-copy { grid-column: auto; } .px-title { font-size: 19px; } }
 @media (prefers-reduced-motion: reduce) { .px-card, .px-card *, .px-card::before, .px-card::after { animation: none !important; transition: none !important; } .px-burst { display: none; } }
 @media (max-width: 560px) { .px-scene { min-height: 84px; } }
+
+/* ---- Footer (components/Footer.tsx): same espresso/cream identity, a little play on hover ---- */
+.ft-hero { display: flex; flex-direction: column; gap: 10px; }
+.ft-kicker { display: flex; align-items: center; gap: 10px; margin: 0; }
+.ft-big { margin: 0; font-size: clamp(2rem, 5.2vw, 3.6rem); line-height: 1.05; letter-spacing: -.02em; font-weight: 400; }
+.ft-big em { font-style: italic; color: var(--color-accent-text); }
+.ft-wifi { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+.ft-wifi i { display: block; width: 3px; border-radius: 1px; background: var(--color-accent-text); transform-origin: bottom; animation: ft-bar 1.8s ease-in-out infinite; }
+.ft-wifi i:nth-child(1) { height: 4px; } .ft-wifi i:nth-child(2) { height: 7px; animation-delay: .15s; }
+.ft-wifi i:nth-child(3) { height: 10px; animation-delay: .3s; } .ft-wifi i:nth-child(4) { height: 14px; animation-delay: .45s; }
+@keyframes ft-bar { 0%, 100% { opacity: .35; transform: scaleY(.7); } 40% { opacity: 1; transform: scaleY(1); } }
+.ft-pill { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border: 1px solid color-mix(in srgb, var(--color-paper) 22%, transparent); border-radius: 999px; font-size: 13.5px; color: color-mix(in srgb, var(--color-paper) 75%, transparent); transition: transform .2s, background .2s, color .2s, border-color .2s; }
+.ft-pill:hover { transform: translateY(-2px) rotate(-1.5deg); background: var(--color-accent); border-color: var(--color-accent); color: var(--color-ink); }
+.ft-link { display: flex; align-items: center; justify-content: space-between; max-width: 190px; padding: 5px 0; border-bottom: 1px dashed color-mix(in srgb, var(--color-paper) 14%, transparent); color: color-mix(in srgb, var(--color-paper) 70%, transparent); transition: color .2s, padding .2s, border-color .2s; }
+.ft-link:hover { color: var(--color-paper); padding-left: 6px; border-color: var(--color-accent); }
+.ft-arrow { opacity: 0; transform: translateX(-6px); transition: opacity .2s, transform .2s; color: var(--color-accent-text); }
+.ft-link:hover .ft-arrow { opacity: 1; transform: none; }
+.ft-chip { padding: 6px 13px; border: 1px solid color-mix(in srgb, var(--color-paper) 22%, transparent); border-radius: 999px; font-size: 13.5px; color: color-mix(in srgb, var(--color-paper) 75%, transparent); transition: transform .2s cubic-bezier(.3, 1.6, .5, 1), background .2s, color .2s, border-color .2s; }
+.ft-chip:nth-child(odd):hover { transform: translateY(-3px) rotate(-2deg); }
+.ft-chip:nth-child(even):hover { transform: translateY(-3px) rotate(2deg); }
+.ft-chip:hover { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-ink); }
+.ft-top { font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; padding: 6px 12px; border: 1px solid color-mix(in srgb, var(--color-paper) 22%, transparent); border-radius: 999px; background: none; cursor: pointer; transition: background .2s, color .2s; }
+.ft-top span { display: inline-block; transition: transform .25s; }
+.ft-top:hover { background: var(--color-paper); color: var(--color-ink); }
+.ft-top:hover span { transform: translateY(-3px); }
+.ft a:focus-visible, .ft-top:focus-visible { outline: 2px solid var(--color-accent-text); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .ft-wifi i { animation: none; } .ft-pill, .ft-chip, .ft-link, .ft-arrow, .ft-top span { transition: none; } .ft-chip:hover, .ft-pill:hover { transform: none; } }
