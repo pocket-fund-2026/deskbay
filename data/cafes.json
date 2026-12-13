@@ -22403,7 +22403,7 @@
         "charging": null,
         "quiet": null,
         "seating": 3.3,
-        "work": null
+        "work": 3.2
       },
       "attrs": {
         "wifi": null,
@@ -22412,7 +22412,7 @@
         "noise": null,
         "seating": "Some tables",
         "seatingStyles": null,
-        "stay": null,
+        "stay": "medium",
         "peakCrowd": null,
         "avgFoodCost": null
       },
@@ -22421,7 +22421,7 @@
         "charging": null,
         "quiet": null,
         "seating": "“The atmosphere is warm and inviting, with comfortable seating and a friendly staff.” (magicpin.in)",
-        "work": null
+        "work": "“❖Indoor seating ❖Work friendly” (district.in)"
       },
       "toggles": [],
       "tags": [],
@@ -22429,7 +22429,7 @@
         "district.in",
         "magicpin.in"
       ],
-      "lastVerifiedAt": "2026-12-10",
+      "lastVerifiedAt": "2026-12-13",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -22643,6 +22643,518 @@
       "publicRating": null,
       "synthesis": null,
       "workability": 2.5,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "drnk-apartment-best-colony-road",
+      "name": "DRNK Apartment, Best Colony Road",
+      "area": "andheri-juhu",
+      "neighborhood": "Best Colony Road, Andheri West",
+      "address": "Bharat Aura Vista, Shop No. 5, Best Colony Road, Andheri West, Mumbai 400102",
+      "latitude": 19.152666,
+      "longitude": 72.830718,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=DRNK%20Apartment%2C%20Best%20Colony%20Road%2C%20Bharat%20Aura%20Vista%2C%20Shop%20No.%205%2C%20Best%20Colony%20Road%2C%20Andheri%20West%2C%20Mumbai%20400102",
+      "openingHours": null,
+      "editorialNote": "A cafe in Best Colony Road. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 2.3,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“The place is smaller than we imagined but the haze, music and cheerful young crowd” (timeout.com)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "timeout.com"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-pure-kitchen-bandra-reclamation",
+      "name": "The Pure Kitchen, Bandra Reclamation",
+      "area": "bandra",
+      "neighborhood": "Bandra Reclamation",
+      "address": "ONGC Lane, Bandra Reclamation (near Uppu)",
+      "latitude": 19.049325,
+      "longitude": 72.829473,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pure%20Kitchen%2C%20Bandra%20Reclamation%2C%20ONGC%20Lane%2C%20Bandra%20Reclamation%20%28near%20Uppu%29",
+      "openingHours": null,
+      "editorialNote": "A cafe in Bandra Reclamation. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.4,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“Plush seating, soft colors, and warm natural textures create a space built for nourishment and mindful breaks.” (homegrown.co.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "thelabmagofficial.com",
+        "homegrown.co.in"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "grey-soul-coffee-roasters-pali-hill",
+      "name": "Grey Soul Coffee Roasters, Pali Hill",
+      "area": "bandra",
+      "neighborhood": "Pali Hill, Bandra West",
+      "address": "25 D, Plot F 516/517, Ward H/W, Pali Hill, Bandra West, Mumbai",
+      "latitude": 19.065213,
+      "longitude": 72.827233,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Grey%20Soul%20Coffee%20Roasters%2C%20Pali%20Hill%2C%2025%20D%2C%20Plot%20F%20516%2F517%2C%20Ward%20H%2FW%2C%20Pali%20Hill%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Pali Hill. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Lovely and quiet café off a buzzing Bandra road.” (district.in)",
+        "seating": "“makes for a generous, airy space to lounge.” (luxebook.in)",
+        "work": "“Regulars head upstairs to disconnect from their phones, while the ground floor stays busier with laptop workers.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "luxebook.in"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.4,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "seven-to-nine-grams-coffee-roasters-16th-road",
+      "name": "Seven To Nine Grams Coffee Roasters, 16th Road",
+      "area": "bandra",
+      "neighborhood": "16th Road, Bandra West",
+      "address": "Shop No 3, 16th Road, 16th and, 33rd Rd, across Mini Punjab, junction, Bandra West, Mumbai",
+      "latitude": 19.072365,
+      "longitude": 72.831339,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Seven%20To%20Nine%20Grams%20Coffee%20Roasters%2C%2016th%20Road%2C%20Shop%20No%203%2C%2016th%20Road%2C%2016th%20and%2C%2033rd%20Rd%2C%20across%20Mini%20Punjab%2C%20junction%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in 16th Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "curlytales.com"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "kapibar-hill-road",
+      "name": "Kapibar, Hill Road",
+      "area": "bandra",
+      "neighborhood": "Hill Road, Bandra West",
+      "address": "Shop 1, Ground Floor, Dawood Suleman Building, Hill Road, Bandra West, Mumbai",
+      "latitude": 19.0532,
+      "longitude": 72.824144,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kapibar%2C%20Hill%20Road%2C%20Shop%201%2C%20Ground%20Floor%2C%20Dawood%20Suleman%20Building%2C%20Hill%20Road%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Hill Road. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 1.7,
+        "seating": 1.6,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Loud",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“The place was buzzing with the usual new-reel-trend crowd, so there was a line” (district.in)",
+        "seating": "“The café was extremely small and uncomfortable to sit in.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafenately-coffee-chembur",
+      "name": "Cafenately Coffee, Chembur",
+      "area": "eastern-suburbs",
+      "neighborhood": "Chembur",
+      "address": "Shop 3B, Coral Classic Commercial Complex, Road 20, Chembur, Mumbai",
+      "latitude": 19.059523,
+      "longitude": 72.89903,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafenately%20Coffee%2C%20Chembur%2C%20Shop%203B%2C%20Coral%20Classic%20Commercial%20Complex%2C%20Road%2020%2C%20Chembur%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chembur. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 3.4,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“A quiet cafe tucked in a corner of Chembur and serving killer brownie ice cream” (district.in)",
+        "seating": "“The ambiance is cozy, making it a great spot to relax with a good cup of coffee.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "a-votre-sante-cafe-chandivali",
+      "name": "A Votre Sante Cafe, Chandivali",
+      "area": "eastern-suburbs",
+      "neighborhood": "Chandivali, Powai",
+      "address": "Shop G-5, G-6, Nahar Optionz Shopping Plaza, Ward L, Opposite D Mart, Chandivali, Mumbai",
+      "latitude": 19.109148,
+      "longitude": 72.894579,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=A%20Votre%20Sante%20Cafe%2C%20Chandivali%2C%20Shop%20G-5%2C%20G-6%2C%20Nahar%20Optionz%20Shopping%20Plaza%2C%20Ward%20L%2C%20Opposite%20D%20Mart%2C%20Chandivali%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chandivali. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3.4,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“There's free Wi-Fi, and they have both indoor and outdoor seating.” (district.in)",
+        "charging": null,
+        "quiet": null,
+        "seating": "“A picture-perfect cafe with dreamy aesthetics, cozy corners, and major Instagram moments at every turn.” (district.in)",
+        "work": "“The ambiance is warm, aesthetic, and perfect for both chill catch-ups and work sessions.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.4,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "lys-patisserie-cafe-hiranandani-estate",
+      "name": "Lys Patisserie Cafe, Hiranandani Estate",
+      "area": "thane",
+      "neighborhood": "Hiranandani Estate, Thane West",
+      "address": "Shop 11, Ground Floor, Solus Business Park, Zone-1, Ghodbunder Road, Hiranandani Estate, Thane West, Thane",
+      "latitude": 19.258689,
+      "longitude": 72.969991,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lys%20Patisserie%20Cafe%2C%20Hiranandani%20Estate%2C%20Shop%2011%2C%20Ground%20Floor%2C%20Solus%20Business%20Park%2C%20Zone-1%2C%20Ghodbunder%20Road%2C%20Hiranandani%20Estate%2C%20Thane%20West%2C%20Thane",
+      "openingHours": null,
+      "editorialNote": "A cafe in Hiranandani Estate. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.1,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“It was a cozy cafe.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "abcoffee-hiranandani-estate",
+      "name": "abcoffee, Hiranandani Estate",
+      "area": "thane",
+      "neighborhood": "Hiranandani Estate, Thane West",
+      "address": "Ground Floor Lobby, Centaurus, Central Avenue, Vartaknagar, Zone 1, Hiranandani Estate, Thane West, Thane",
+      "latitude": 19.254929,
+      "longitude": 72.98207,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=abcoffee%2C%20Hiranandani%20Estate%2C%20Ground%20Floor%20Lobby%2C%20Centaurus%2C%20Central%20Avenue%2C%20Vartaknagar%2C%20Zone%201%2C%20Hiranandani%20Estate%2C%20Thane%20West%2C%20Thane",
+      "openingHours": null,
+      "editorialNote": "A cafe in Hiranandani Estate. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": 2.9
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": "“perfect for work breaks and casual catch-ups” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-crew-sector-42",
+      "name": "Cafe Crew, Sector 42",
+      "area": "navi-mumbai",
+      "neighborhood": "Sector 42, Nerul",
+      "address": "Shop 13, Sector 42, Nerul, Navi Mumbai",
+      "latitude": 19.019063,
+      "longitude": 73.017597,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Crew%2C%20Sector%2042%2C%20Shop%2013%2C%20Sector%2042%2C%20Nerul%2C%20Navi%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Sector 42. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 2.6,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“Place is small but fine.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-13",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
       "images": [],
       "menuUrl": null
     }
