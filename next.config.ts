@@ -5,11 +5,19 @@ import merged from "./data/merged-slugs.json";
 const nextConfig: NextConfig = {
   // Duplicate cafe listings merged into one page (see lib/cafes.ts MERGED_SLUGS).
   async redirects() {
-    return Object.entries(merged).map(([from, to]) => ({
-      source: `/mumbai/${from}`,
-      destination: `/mumbai/${to}`,
-      permanent: true,
-    }));
+    return [
+      ...Object.entries(merged).map(([from, to]) => ({
+        source: `/mumbai/${from}`,
+        destination: `/mumbai/${to}`,
+        permanent: true,
+      })),
+      // Removed 2026-12-15: the first is a Pune outlet, the second is reported closed since 2002.
+      ...["irani-cafe-wtc-cuffe-parade", "wayside-inn-kala-ghoda"].map((slug) => ({
+        source: `/mumbai/${slug}`,
+        destination: "/mumbai",
+        permanent: true,
+      })),
+    ];
   },
   images: {
     remotePatterns: [

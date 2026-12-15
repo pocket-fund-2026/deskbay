@@ -8653,63 +8653,6 @@
       "menuUrl": null
     },
     {
-      "slug": "wayside-inn-kala-ghoda",
-      "name": "Wayside Inn",
-      "area": "south-bombay",
-      "neighborhood": "Kala Ghoda",
-      "address": "Kala Ghoda, Fort, Mumbai, Maharashtra 400001",
-      "latitude": 18.928,
-      "longitude": 72.832,
-      "website": null,
-      "instagram": null,
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wayside%20Inn%20Kala%20Ghoda%20Fort%20Mumbai",
-      "openingHours": "Mon–Sun 9am–11pm",
-      "editorialNote": "A historic Irani-style cafe near Kala Ghoda where Dr. Ambedkar reportedly worked on the Constitution — heritage over hustle.",
-      "whyWeRecommend": "Charming for the history and old-Bombay atmosphere, but small and often busy with tourists and regulars alike — better for a short work-and-coffee stop than an all-day laptop session.",
-      "scores": {
-        "wifi": null,
-        "charging": null,
-        "quiet": 2.5,
-        "seating": 2,
-        "work": 2
-      },
-      "attrs": {
-        "wifi": "Unknown",
-        "charging": "Few",
-        "chargingNote": null,
-        "noise": "Moderate",
-        "seating": "Limited",
-        "seatingStyles": "Small historic cafe seating",
-        "stay": "short",
-        "peakCrowd": "Lunch and weekend tourist hours",
-        "avgFoodCost": "₹400+"
-      },
-      "evidence": {
-        "wifi": null,
-        "charging": null,
-        "quiet": null,
-        "seating": "Small, historic cafe format",
-        "work": null
-      },
-      "toggles": [
-        "Heritage"
-      ],
-      "tags": [
-        "Irani cafe",
-        "heritage",
-        "Kala Ghoda"
-      ],
-      "sources": [
-        "tripadvisor.in"
-      ],
-      "lastVerifiedAt": "2026-09-23",
-      "publicRating": null,
-      "synthesis": "A charming heritage stop for a short coffee break, but too small and busy for extended laptop work.",
-      "workability": 2,
-      "images": [],
-      "menuUrl": null
-    },
-    {
       "slug": "cafe-universal-fort",
       "name": "Cafe Universal",
       "area": "south-bombay",
@@ -15809,64 +15752,6 @@
       "publicRating": null,
       "synthesis": "A convenient supermarket coffee counter, workable for a short sit-down but not a real work cafe.",
       "workability": 1.5,
-      "images": [],
-      "menuUrl": null
-    },
-    {
-      "slug": "irani-cafe-wtc-cuffe-parade",
-      "name": "Irani Cafe - World Trade Centre",
-      "area": "south-bombay",
-      "neighborhood": "World Trade Centre",
-      "address": "The Arcade, World Trade Centre, Cuffe Parade, Colaba, Mumbai 400005",
-      "latitude": 18.9143,
-      "longitude": 72.8182,
-      "website": "https://www.iranicafe.in/",
-      "instagram": null,
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Irani%20Cafe%20World%20Trade%20Centre%20Arcade%20Cuffe%20Parade%20Colaba%20Mumbai",
-      "openingHours": "Opens 3am daily",
-      "editorialNote": "A modern homage-brand Irani cafe inside WTC that opens at 3am to catch the earliest working crowd.",
-      "whyWeRecommend": "This Irani Cafe outlet opened specifically to serve WTC's round-the-clock working crowd, with bun-maska, chai and full breakfast-to-dinner service. Real cafe seating and an early-open schedule make it a genuinely practical stop for anyone working odd hours near WTC, though it's a chain reinterpretation rather than an original Irani institution.",
-      "scores": {
-        "wifi": null,
-        "charging": null,
-        "quiet": 2,
-        "seating": 3,
-        "work": 2.5
-      },
-      "attrs": {
-        "wifi": "Unknown",
-        "charging": "Unknown",
-        "chargingNote": null,
-        "noise": "Moderate",
-        "seating": "Some tables",
-        "seatingStyles": "Classic Irani-cafe-style tables and chairs",
-        "stay": "medium",
-        "peakCrowd": "Early morning and lunch",
-        "avgFoodCost": "₹350+"
-      },
-      "evidence": {
-        "wifi": null,
-        "charging": null,
-        "quiet": null,
-        "seating": "Cafe format explicitly built to seat WTC's working crowd from 3am",
-        "work": "Located inside the World Trade Centre (an IT/office hub); the outlet opens at 3am and is positioned to serve the working crowd throughout the day, with a warm response from office workers (iranicafe.in)."
-      },
-      "toggles": [
-        "Opens at 3am",
-        "All-day breakfast"
-      ],
-      "tags": [
-        "irani cafe",
-        "casual",
-        "chain"
-      ],
-      "sources": [
-        "iranicafe.in"
-      ],
-      "lastVerifiedAt": "2026-09-23",
-      "publicRating": null,
-      "synthesis": "An early-opening, all-day Irani-style cafe genuinely built for the WTC working crowd — decent for an early coffee or quick work session.",
-      "workability": 3,
       "images": [],
       "menuUrl": null
     },

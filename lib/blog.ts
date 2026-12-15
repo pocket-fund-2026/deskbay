@@ -49,7 +49,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "best-cafes-to-work-from-in-south-bombay",
     title: "The best cafes to work from in South Bombay",
     description:
-      "135 cafes across Fort, Colaba, Ballard Estate and Nariman Point — our scored, cited ranking of which ones actually hold up for a work session.",
+      "133 cafes across Fort, Colaba, Ballard Estate and Nariman Point — our scored, cited ranking of which ones actually hold up for a work session.",
     date: "2026-09-24",
     lastUpdated: "2026-10-15",
     readingTime: "5 min read",
@@ -201,6 +201,7 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "The Mumbai cafes recorded as open until midnight or later every day, ranked by workability score, with closing times and the count by area.",
     date: "2026-12-01",
+    lastUpdated: "2026-12-15",
     readingTime: "3 min read",
   },
   {
