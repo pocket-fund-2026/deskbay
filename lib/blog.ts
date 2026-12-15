@@ -203,6 +203,14 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-01",
     readingTime: "3 min read",
   },
+  {
+    slug: "irani-cafes-in-mumbai-open-december-2026",
+    title: "Irani cafes in Mumbai: which are open in December 2026?",
+    description:
+      "Leopold, Kyani and Yazdani are reported shut. Mondegar and Olympia are back. What we could confirm on 15 December 2026, and where to sit with a laptop.",
+    date: "2026-12-15",
+    readingTime: "3 min read",
+  },
 ];
 
 // Hand-written posts (BLOG_POSTS, which the dashboard publisher edits) plus Sit Report editions. Read this, not BLOG_POSTS.
