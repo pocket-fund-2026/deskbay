@@ -22548,7 +22548,7 @@
       "scores": {
         "wifi": null,
         "charging": null,
-        "quiet": null,
+        "quiet": 1.6,
         "seating": 2.3,
         "work": null
       },
@@ -22556,7 +22556,7 @@
         "wifi": null,
         "charging": null,
         "chargingNote": null,
-        "noise": null,
+        "noise": "Loud",
         "seating": "Limited",
         "seatingStyles": null,
         "stay": null,
@@ -22566,7 +22566,7 @@
       "evidence": {
         "wifi": null,
         "charging": null,
-        "quiet": null,
+        "quiet": "“The place is smaller than we imagined but the haze, music and cheerful young crowd more than make up for it.” (timeout.com)",
         "seating": "“The place is smaller than we imagined but the haze, music and cheerful young crowd” (timeout.com)",
         "work": null
       },
@@ -22575,7 +22575,7 @@
       "sources": [
         "timeout.com"
       ],
-      "lastVerifiedAt": "2026-12-13",
+      "lastVerifiedAt": "2026-12-16",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -23040,6 +23040,529 @@
       "publicRating": null,
       "synthesis": null,
       "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "everhome-cafe-ranwar",
+      "name": "Everhome Cafe, Ranwar",
+      "area": "bandra",
+      "neighborhood": "Ranwar, Bandra West",
+      "address": "51, Waroda Rd, Ranwar, Bandra West, Mumbai, Maharashtra",
+      "latitude": 19.05408,
+      "longitude": 72.829766,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Everhome%20Cafe%2C%20Ranwar%2C%2051%2C%20Waroda%20Rd%2C%20Ranwar%2C%20Bandra%20West%2C%20Mumbai%2C%20Maharashtra",
+      "openingHours": null,
+      "editorialNote": "A cafe in Ranwar. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 3.4,
+        "work": 2.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“It holds 90 people indoors, and yet nothing feels crowded or cafeteria-loud.” (indiafoodnetwork.in)",
+        "seating": "“The house holds 90 seats indoors, unfolding room by room, each with its own mood.” (boldoutline.in)",
+        "work": "“Laptops allowed Monday to Friday” (boldoutline.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "curlytales.com",
+        "indiafoodnetwork.in",
+        "boldoutline.in"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.1,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "mag-st-cafe-16th-road",
+      "name": "Mag St. Cafe, 16th Road",
+      "area": "bandra",
+      "neighborhood": "16th Road, Bandra West",
+      "address": "Construction House A, 16th Road, Bandra West, Mumbai",
+      "latitude": 19.072665,
+      "longitude": 72.831539,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mag%20St.%20Cafe%2C%2016th%20Road%2C%20Construction%20House%20A%2C%2016th%20Road%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in 16th Road. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2.2,
+        "seating": 1.5,
+        "work": 3
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Loud",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Noise levels can rise during peak hours, consider off-peak times for a quieter experience.” (airial.travel)",
+        "seating": "“the place is congested, too many tables in a small area” (district.in)",
+        "work": "“Natural lighting ❖Work friendly” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "lbb.in",
+        "airial.travel",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 2.2,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "tokyo-matcha-bar-cafe-chapel-road",
+      "name": "Tokyo Matcha Bar & Cafe, Chapel Road",
+      "area": "bandra",
+      "neighborhood": "Chapel Road, Bandra West",
+      "address": "Silvilla House, Chapel Road, Near Lovely Stores, Bandra West, Mumbai",
+      "latitude": 19.052756,
+      "longitude": 72.82874,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Matcha%20Bar%20%26%20Cafe%2C%20Chapel%20Road%2C%20Silvilla%20House%2C%20Chapel%20Road%2C%20Near%20Lovely%20Stores%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chapel Road. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3,
+        "seating": 1.6,
+        "work": 3
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Visiting during early lunch (12:00 PM) or a weekday evening offers a more tranquil experience.” (placestovisitinmumbaiz.blogspot.com)",
+        "seating": "“A tad cramped for a sit down meal, this matcha bar is far better suited for a grab-and-go.” (luxebook.in)",
+        "work": "“Those who appreciate a serene, chic, and quiet place to work or meet friends.” (placestovisitinmumbaiz.blogspot.com)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "lbb.in",
+        "placestovisitinmumbaiz.blogspot.com",
+        "luxebook.in",
+        "oteats.outlooktraveller.com",
+        "spinach.guide"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 2.5,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "backyard-brew-versova",
+      "name": "Backyard Brew, Versova",
+      "area": "andheri-juhu",
+      "neighborhood": "Versova, Andheri West",
+      "address": "Shop No. 1 & 2, Poseidon Apartment, Inlaks Nagar, Versova, Andheri West, Mumbai 400061",
+      "latitude": 19.130852,
+      "longitude": 72.821777,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Backyard%20Brew%2C%20Versova%2C%20Shop%20No.%201%20%26%202%2C%20Poseidon%20Apartment%2C%20Inlaks%20Nagar%2C%20Versova%2C%20Andheri%20West%2C%20Mumbai%20400061",
+      "openingHours": null,
+      "editorialNote": "A cafe in Versova. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 3.2,
+        "work": 3.1
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Ambience and surrounding was nice and peaceful.” (district.in)",
+        "seating": "“The cafe space was really nice & service was great!” (district.in)",
+        "work": "“ideal for casual meetups, remote work, brunches, and coffee dates” (dinecup.com)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "timeout.com",
+        "district.in",
+        "dinecup.com"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.2,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "goat-brew-oshiwara",
+      "name": "Goat Brew, Oshiwara",
+      "area": "andheri-juhu",
+      "neighborhood": "Oshiwara, Andheri West",
+      "address": "Shop 5, Ekdant Cooperative Housing Society Limited, New Link Road, Oshiwara, Andheri West, Mumbai",
+      "latitude": 19.14218,
+      "longitude": 72.833156,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Goat%20Brew%2C%20Oshiwara%2C%20Shop%205%2C%20Ekdant%20Cooperative%20Housing%20Society%20Limited%2C%20New%20Link%20Road%2C%20Oshiwara%2C%20Andheri%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Oshiwara. Published evidence covers 4 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3,
+        "charging": null,
+        "quiet": 2,
+        "seating": 3.4,
+        "work": 3
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Loud",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“Wi-Fi available ❖Outdoor seating” (district.in)",
+        "charging": null,
+        "quiet": "“They also host live music, DJ nights, karaoke and Sunday sundowners” (district.in)",
+        "seating": "“The restaurant is spacious and has lovely boho vibes.” (district.in)",
+        "work": "“Kid-friendly ❖Work friendly” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 2.9,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-arpan-vile-parle-east",
+      "name": "Cafe Arpan, Vile Parle East",
+      "area": "andheri-juhu",
+      "neighborhood": "Vile Parle East",
+      "address": "Shop No. 3, Zee Jayshree, Prarthana Samaj Rd, Satsang CHSL, Navpada, Vile Parle East, Mumbai, Maharashtra 400057",
+      "latitude": 19.100728,
+      "longitude": 72.844562,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Arpan%2C%20Vile%20Parle%20East%2C%20Shop%20No.%203%2C%20Zee%20Jayshree%2C%20Prarthana%20Samaj%20Rd%2C%20Satsang%20CHSL%2C%20Navpada%2C%20Vile%20Parle%20East%2C%20Mumbai%2C%20Maharashtra%20400057",
+      "openingHours": null,
+      "editorialNote": "A cafe in Vile Parle East. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 2.1,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“It's so small, you'd almost miss it!” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "timeout.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "abcoffee-chembur",
+      "name": "abcoffee, Chembur",
+      "area": "eastern-suburbs",
+      "neighborhood": "Chembur",
+      "address": "569, Shop 3, Ground Floor, Srisundra CHS, ST Road, Chembur, Mumbai",
+      "latitude": 19.055877,
+      "longitude": 72.902607,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=abcoffee%2C%20Chembur%2C%20569%2C%20Shop%203%2C%20Ground%20Floor%2C%20Srisundra%20CHS%2C%20ST%20Road%2C%20Chembur%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chembur, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "blue-tokai-coffee-roasters-ghatkopar-east",
+      "name": "Blue Tokai Coffee Roasters, Ghatkopar East",
+      "area": "eastern-suburbs",
+      "neighborhood": "Ghatkopar East",
+      "address": "Shop No 1, Nav Indralok CHS, 90 Feet Road, Ghatkopar East, Mumbai - 400077",
+      "latitude": 19.074625,
+      "longitude": 72.906345,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Blue%20Tokai%20Coffee%20Roasters%2C%20Ghatkopar%20East%2C%20Shop%20No%201%2C%20Nav%20Indralok%20CHS%2C%2090%20Feet%20Road%2C%20Ghatkopar%20East%2C%20Mumbai%20-%20400077",
+      "openingHours": null,
+      "editorialNote": "A cafe in Ghatkopar East. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3.1,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“Plenty of tables inside & outside and have wifi, clean washrooms & some food options!” (stores.bluetokaicoffee.com)",
+        "charging": null,
+        "quiet": null,
+        "seating": "“Plenty of tables inside & outside and have wifi, clean washrooms & some food options!” (stores.bluetokaicoffee.com)",
+        "work": "“I've been working remotely from here and have had a great experience!” (stores.bluetokaicoffee.com)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "stores.bluetokaicoffee.com"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.3,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "chaai-centre-cafe-co-working-sector-11",
+      "name": "Chaai Centre Café & Co-working, Sector 11",
+      "area": "navi-mumbai",
+      "neighborhood": "Sector 11, CBD Belapur",
+      "address": "Shop No-14, Mayuresh Cosmos, Sector 11, CBD Belapur, Navi Mumbai, Maharashtra 400614",
+      "latitude": 19.119098,
+      "longitude": 72.992613,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chaai%20Centre%20Caf%C3%A9%20%26%20Co-working%2C%20Sector%2011%2C%20Shop%20No-14%2C%20Mayuresh%20Cosmos%2C%20Sector%2011%2C%20CBD%20Belapur%2C%20Navi%20Mumbai%2C%20Maharashtra%20400614",
+      "openingHours": null,
+      "editorialNote": "A cafe in Sector 11. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.2,
+        "seating": 3.5,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“A place with no fancy arrangements, no loud music.” (district.in)",
+        "seating": "“large outdoor seating is big plus point.” (district.in)",
+        "work": "“Chaai Centre is best Cafe in Belapur to seat for longer time and do your work” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "wanderlog.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.4,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "bombay-island-coffee-roasters-veera-desai",
+      "name": "Bombay Island Coffee Roasters, Veera Desai",
+      "area": "andheri-juhu",
+      "neighborhood": "Veera Desai, Andheri West",
+      "address": "Shop 3, Ground Floor, Chandak Unicorn, Veera Desai Area, Mumbai",
+      "latitude": 19.139482,
+      "longitude": 72.836856,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bombay%20Island%20Coffee%20Roasters%2C%20Veera%20Desai%2C%20Shop%203%2C%20Ground%20Floor%2C%20Chandak%20Unicorn%2C%20Veera%20Desai%20Area%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Veera Desai. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.2,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“looking for a peaceful and aesthetic café in Andheri West” (district.in)",
+        "seating": "“A community-style seating area creates a flexible environment suitable for co-working sessions” (travelandtourworld.com)",
+        "work": "“simply bringing your laptop and getting some work done.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "travelandtourworld.com"
+      ],
+      "lastVerifiedAt": "2026-12-16",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.3,
       "images": [],
       "menuUrl": null
     }
