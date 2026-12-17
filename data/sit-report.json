@@ -56,5 +56,63 @@
    "slug": "15-best-cafes-to-work-from-in-mumbai",
    "label": "The best work cafes in Mumbai: the full guide"
   }
+ },
+ {
+  "no": 2,
+  "slug": "mumbai-cafes-with-reliable-wifi-sit-report-no-2",
+  "date": "2026-12-17",
+  "title": "Mumbai cafes with reliable wifi: Sit Report No. 2",
+  "topic": "wifi",
+  "description": "Mumbai cafes with reliable wifi: 6 top picks ranked by the wifi score, from 122 scored Mumbai cafes. Sit Report No. 2, 17 Dec 2026.",
+  "answer": "Kitchen Garden by Suzette in St John Street leads Sit Report No. 2: Mumbai cafes with reliable wifi, with a work score of 3.2/5. It tops 6 picks chosen from 122 qualifying Mumbai cafes and ranked from published, cited evidence (data as of 17 Dec 2026).",
+  "heroAlt": "A sunrise over the Bombay skyline with a steaming cup of coffee",
+  "cafes": [
+   {
+    "slug": "kitchen-garden-by-suzette-st-john-street",
+    "note": "Listed as work-friendly with wifi and a quieter room, but reviewers call it tiny and always crowded with tables packed close, and no source mentions outlets."
+   },
+   {
+    "slug": "starbucks-infiniti-mall-lokhandwala",
+    "note": "One of the more consistently work-friendly chain cafes in the Lokhandwala area, per multiple local guides."
+   },
+   {
+    "slug": "love-n-latte-malad-west",
+    "note": "One of the few Malad West cafes explicitly set up for remote workers with dedicated desk seating."
+   },
+   {
+    "slug": "blue-tokai-versova-jp-road",
+    "note": "A dependable, industry-adjacent specialty coffee stop near Aram Nagar, good for a genuine work session."
+   },
+   {
+    "slug": "starbucks-colaba",
+    "note": "The most dependable laptop option in core Colaba — not characterful, but it actually works as a workspace."
+   },
+   {
+    "slug": "the-burrow-cafe-cuffe-parade",
+    "note": "Marketed as laptop-friendly and sharing a building with an established work-cafe; a reasonable bet for a few hours of work, unverified beyond self-description."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which Mumbai cafe is best for reliable wifi?",
+    "a": "Kitchen Garden by Suzette in St John Street ranks first in this edition with a work score of 3.2/5, followed by Starbucks and Love N Latte."
+   },
+   {
+    "q": "How are these cafes ranked?",
+    "a": "Cafes are scored on a nine-factor workability model built from published evidence, led by power, wifi, seating and long-stay policy, and every finding is cited on the cafe's page. This list is ranked by the wifi score."
+   },
+   {
+    "q": "How often is this list updated?",
+    "a": "A new Sit Report theme is published every Thursday, and scores update as new evidence is verified."
+   },
+   {
+    "q": "How can I get the Sit Report by email?",
+    "a": "Subscribe for free at bombaycafemap.com/sit-report. Every edition is also published on the Bombay Cafe Map blog."
+   }
+  ],
+  "guide": {
+   "slug": "best-cafes-with-wifi-in-mumbai",
+   "label": "Mumbai cafes with reliable wifi: the full guide"
+  }
  }
 ]
