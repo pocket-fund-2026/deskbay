@@ -14,6 +14,7 @@ import OpenBadge from "@/components/OpenBadge";
 import { parseOpeningHours, toSchemaOpeningHours } from "@/lib/hours";
 import { cafeDescription, cafeTitle } from "@/lib/snippet";
 import ScoreFill from "@/components/ScoreFill";
+import CafeGuides from "@/components/CafeGuides";
 import CountUp from "@/components/CountUp";
 import { cafeInsight } from "@/lib/cafeInsights";
 import { getVisit } from "@/lib/visits";
@@ -476,6 +477,8 @@ export default async function CafePage({ params }: { params: Promise<{ slug: str
             ))}
           </ul>
         </div>
+
+        <CafeGuides cafeSlug={cafe.slug} area={cafe.area} areaName={areaName} />
 
         {nearby.length > 0 && (
           <div className="mt-10">
