@@ -23372,14 +23372,14 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=abcoffee%2C%20Chembur%2C%20569%2C%20Shop%203%2C%20Ground%20Floor%2C%20Srisundra%20CHS%2C%20ST%20Road%2C%20Chembur%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in Chembur, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Chembur. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
         "charging": null,
         "quiet": null,
         "seating": null,
-        "work": null
+        "work": 2.6
       },
       "attrs": {
         "wifi": null,
@@ -23388,7 +23388,7 @@
         "noise": null,
         "seating": null,
         "seatingStyles": null,
-        "stay": null,
+        "stay": "medium",
         "peakCrowd": null,
         "avgFoodCost": null
       },
@@ -23397,14 +23397,14 @@
         "charging": null,
         "quiet": null,
         "seating": null,
-        "work": null
+        "work": "“making it perfect for work breaks and casual catch-ups.” (district.in)"
       },
       "toggles": [],
       "tags": [],
       "sources": [
         "district.in"
       ],
-      "lastVerifiedAt": "2026-12-16",
+      "lastVerifiedAt": "2026-12-19",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -23563,6 +23563,519 @@
       "publicRating": null,
       "synthesis": null,
       "workability": 3.3,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "sailors-cafe-sector-15",
+      "name": "Sailors' Cafe, Sector 15",
+      "area": "navi-mumbai",
+      "neighborhood": "Sector 15, CBD Belapur",
+      "address": "Shop no.9 CHS Belle Vista, Sector 15, CBD Belapur, Navi Mumbai, Maharashtra 400614, India",
+      "latitude": 19.123232,
+      "longitude": 72.991508,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sailors%27%20Cafe%2C%20Sector%2015%2C%20Shop%20no.9%20CHS%20Belle%20Vista%2C%20Sector%2015%2C%20CBD%20Belapur%2C%20Navi%20Mumbai%2C%20Maharashtra%20400614%2C%20India",
+      "openingHours": null,
+      "editorialNote": "A cafe in Sector 15. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.1,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“They have a decent seating arrangement and the ambience gives a retro replaced vibe.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "wanderlog.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-boston-cafe-patisserie-viviana-mall",
+      "name": "The Boston Cafe & Patisserie, Viviana Mall",
+      "area": "thane",
+      "neighborhood": "Viviana Mall, Majiwada, Thane",
+      "address": "Shop No. 29A, 2nd Floor, Viviana Mall, Eastern Express Hwy, Laxmi Nagar, Majiwada, Thane, Maharashtra 400601, India",
+      "latitude": 19.209073,
+      "longitude": 72.971807,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Boston%20Cafe%20%26%20Patisserie%2C%20Viviana%20Mall%2C%20Shop%20No.%2029A%2C%202nd%20Floor%2C%20Viviana%20Mall%2C%20Eastern%20Express%20Hwy%2C%20Laxmi%20Nagar%2C%20Majiwada%2C%20Thane%2C%20Maharashtra%20400601%2C%20India",
+      "openingHours": null,
+      "editorialNote": "A cafe in Viviana Mall, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "wanderlog.com"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "ambrosia-marol-naka",
+      "name": "Ambrosia, Marol Naka",
+      "area": "andheri-juhu",
+      "neighborhood": "Marol Naka, Andheri East",
+      "address": "Shop 2, Wellington Business Park 2, Opposite Skyline Icon, Andheri- Kurla Road, Marol Naka, Mumbai",
+      "latitude": 19.111055,
+      "longitude": 72.871591,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ambrosia%2C%20Marol%20Naka%2C%20Shop%202%2C%20Wellington%20Business%20Park%202%2C%20Opposite%20Skyline%20Icon%2C%20Andheri-%20Kurla%20Road%2C%20Marol%20Naka%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Marol Naka. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Loud",
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Visit during off-peak hours to avoid crowds as it's a small cafe” (wanderlog.com)",
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "magicpin.in",
+        "wanderlog.com"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "pefe-the-pet-cafe-lokhandwala-complex",
+      "name": "Pefe - The Pet Cafe, Lokhandwala Complex",
+      "area": "andheri-juhu",
+      "neighborhood": "Lokhandwala Complex, Andheri West",
+      "address": "Shop 4/5 Ohh My Dog, Clanfield, Opposite Ashoka Academy, Lokhandwala Complex, Andheri West, Mumbai",
+      "latitude": 19.143099,
+      "longitude": 72.824606,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pefe%20-%20The%20Pet%20Cafe%2C%20Lokhandwala%20Complex%2C%20Shop%204%2F5%20Ohh%20My%20Dog%2C%20Clanfield%2C%20Opposite%20Ashoka%20Academy%2C%20Lokhandwala%20Complex%2C%20Andheri%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Lokhandwala Complex, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "magicpin.in"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "suzette-creperie-cafe-hiranandani-gardens",
+      "name": "Suzette Creperie & Cafe, Hiranandani Gardens",
+      "area": "eastern-suburbs",
+      "neighborhood": "Hiranandani Gardens, Powai",
+      "address": "Shop 2, Ventura Building, Next to Aroma's, Hiranandani Gardens, Powai, Mumbai",
+      "latitude": 19.118388,
+      "longitude": 72.911464,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Suzette%20Creperie%20%26%20Cafe%2C%20Hiranandani%20Gardens%2C%20Shop%202%2C%20Ventura%20Building%2C%20Next%20to%20Aroma%27s%2C%20Hiranandani%20Gardens%2C%20Powai%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Hiranandani Gardens, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "magicpin.in"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "gratitude-house-sherly-rajan-road",
+      "name": "Gratitude House, Sherly Rajan Road",
+      "area": "bandra",
+      "neighborhood": "Sherly Rajan Road, Bandra West",
+      "address": "Ground Floor, G-1 & G-2, Church Building, St Xavier Court, Sherly Rajan Rd, Rizvi Complex, Bandra West",
+      "latitude": 19.065615,
+      "longitude": 72.824791,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Gratitude%20House%2C%20Sherly%20Rajan%20Road%2C%20Ground%20Floor%2C%20G-1%20%26%20G-2%2C%20Church%20Building%2C%20St%20Xavier%20Court%2C%20Sherly%20Rajan%20Rd%2C%20Rizvi%20Complex%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Sherly Rajan Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "thebetterindia.com"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "bambai-nazariya-aram-nagar",
+      "name": "Bambai Nazariya, Aram Nagar",
+      "area": "andheri-juhu",
+      "neighborhood": "Aram Nagar, Versova, Andheri West",
+      "address": "30, Aram Nagar Part 2, Jeet Nagar, Versova, Andheri West",
+      "latitude": 19.132178,
+      "longitude": 72.812653,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bambai%20Nazariya%2C%20Aram%20Nagar%2C%2030%2C%20Aram%20Nagar%20Part%202%2C%20Jeet%20Nagar%2C%20Versova%2C%20Andheri%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Aram Nagar, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "thebetterindia.com"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-daily-all-day-mumbai-sv-road",
+      "name": "The Daily All Day Mumbai, SV Road",
+      "area": "bandra",
+      "neighborhood": "SV Road, Bandra West",
+      "address": "Ground Floor, SV Road, Near Shoppers Stop, Near Linking Road, Bandra West",
+      "latitude": 19.125966,
+      "longitude": 72.846926,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Daily%20All%20Day%20Mumbai%2C%20SV%20Road%2C%20Ground%20Floor%2C%20SV%20Road%2C%20Near%20Shoppers%20Stop%2C%20Near%20Linking%20Road%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in SV Road. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 1.5,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Loud",
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“it was loud anyway” (district.in)",
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "thebetterindia.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-arpan-juhu",
+      "name": "Cafe Arpan, Juhu",
+      "area": "andheri-juhu",
+      "neighborhood": "Juhu",
+      "address": "Shop 20, Juhu Ruturaj CHS, Opposite SNDT Women's University, Juhu",
+      "latitude": 19.107321,
+      "longitude": 72.827728,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Arpan%2C%20Juhu%2C%20Shop%2020%2C%20Juhu%20Ruturaj%20CHS%2C%20Opposite%20SNDT%20Women%27s%20University%2C%20Juhu",
+      "openingHours": null,
+      "editorialNote": "A cafe in Juhu, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "thebetterindia.com"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "light-house-cafe-worli",
+      "name": "Light House Cafe, Worli",
+      "area": "central-mumbai",
+      "neighborhood": "Worli",
+      "address": "Sunville Banquets, Ground Floor, 9, Dr. Annie Besant Road, Worli, Mumbai",
+      "latitude": 19.012237,
+      "longitude": 72.822278,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Light%20House%20Cafe%2C%20Worli%2C%20Sunville%20Banquets%2C%20Ground%20Floor%2C%209%2C%20Dr.%20Annie%20Besant%20Road%2C%20Worli%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Worli, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "lbb.in"
+      ],
+      "lastVerifiedAt": "2026-12-19",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
       "images": [],
       "menuUrl": null
     }
