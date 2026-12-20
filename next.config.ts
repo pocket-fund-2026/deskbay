@@ -19,6 +19,13 @@ const nextConfig: NextConfig = {
       })),
     ];
   },
+  // Separate Markdown URL per page (<path>.md); same renderer as Accept: text/markdown.
+  async rewrites() {
+    return [
+      { source: "/index.md", destination: "/api/markdown" },
+      { source: "/:path(.+)\\.md", destination: "/api/markdown/:path" },
+    ];
+  },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "upload.wikimedia.org" },

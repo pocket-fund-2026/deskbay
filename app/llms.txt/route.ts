@@ -24,6 +24,19 @@ export function GET() {
   const guideLines = ALL_POSTS.map((p) => `- ${p.title}: ${p.description} https://bombaycafemap.com/blog/${p.slug}`).join("\n");
   const collectionLines = COLLECTIONS.map((c) => `- ${c.title}: ${c.description} https://bombaycafemap.com/collections/${c.slug}`).join("\n");
 
+  const mdLines = [
+    "/",
+    "/mumbai",
+    "/about",
+    "/glossary",
+    "/blog",
+    "/collections",
+    ...ALL_POSTS.map((p) => `/blog/${p.slug}`),
+    ...COLLECTIONS.map((c) => `/collections/${c.slug}`),
+  ]
+    .map((u) => `- https://bombaycafemap.com${u === "/" ? "/index" : u}.md`)
+    .join("\n");
+
   const body = `# Bombay Cafe Map
 
 > Bombay Cafe Map ranks Mumbai cafes on how good they actually are to work from: wifi, power outlets, noise and seating, across the whole city.
@@ -64,6 +77,10 @@ ${collectionLines}
 - /contact: how to reach the project (Instagram DM; no email or phone)
 - /privacy and /terms: policies
 - Any page returns Markdown when requested with Accept: text/markdown
+
+## Markdown versions (same content as the HTML page, at a separate URL)
+Append .md to any page URL (cafe pages too: /mumbai/<slug>.md).
+${mdLines}
 
 ## Cafes (sorted by workability score, highest first; unscored entries last)
 ${cafeLines}
