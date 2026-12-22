@@ -212,6 +212,14 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-12-15",
     readingTime: "3 min read",
   },
+  {
+    slug: "best-cafes-to-work-from-in-powai",
+    title: "Best cafes to work from in Powai",
+    description:
+      "Cogs and Brews scores highest for work in Powai. Compare wifi, plugs, noise and hours for five Powai and Chandivali cafes, with gaps marked.",
+    date: "2026-12-22",
+    readingTime: "2 min read",
+  },
 ];
 
 // Hand-written posts (BLOG_POSTS, which the dashboard publisher edits) plus Sit Report editions. Read this, not BLOG_POSTS.
