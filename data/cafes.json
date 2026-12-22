@@ -23583,7 +23583,7 @@
       "scores": {
         "wifi": null,
         "charging": null,
-        "quiet": null,
+        "quiet": 3.2,
         "seating": 3.1,
         "work": null
       },
@@ -23591,7 +23591,7 @@
         "wifi": null,
         "charging": null,
         "chargingNote": null,
-        "noise": null,
+        "noise": "Moderate",
         "seating": "Some tables",
         "seatingStyles": null,
         "stay": null,
@@ -23601,7 +23601,7 @@
       "evidence": {
         "wifi": null,
         "charging": null,
-        "quiet": null,
+        "quiet": "“everything just made me feel soo peaceful” (district.in)",
         "seating": "“They have a decent seating arrangement and the ambience gives a retro replaced vibe.” (district.in)",
         "work": null
       },
@@ -23611,7 +23611,7 @@
         "wanderlog.com",
         "district.in"
       ],
-      "lastVerifiedAt": "2026-12-19",
+      "lastVerifiedAt": "2026-12-22",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -23687,7 +23687,7 @@
         "wifi": null,
         "charging": null,
         "quiet": 2,
-        "seating": null,
+        "seating": 2.7,
         "work": null
       },
       "attrs": {
@@ -23695,7 +23695,7 @@
         "charging": null,
         "chargingNote": null,
         "noise": "Loud",
-        "seating": null,
+        "seating": "Limited",
         "seatingStyles": null,
         "stay": null,
         "peakCrowd": null,
@@ -23705,16 +23705,17 @@
         "wifi": null,
         "charging": null,
         "quiet": "“Visit during off-peak hours to avoid crowds as it's a small cafe” (wanderlog.com)",
-        "seating": null,
+        "seating": "“It's a nice small cafe not a very big one.” (wanderlog.com)",
         "work": null
       },
       "toggles": [],
       "tags": [],
       "sources": [
         "magicpin.in",
-        "wanderlog.com"
+        "wanderlog.com",
+        "theengineergobblers.wordpress.com"
       ],
-      "lastVerifiedAt": "2026-12-19",
+      "lastVerifiedAt": "2026-12-22",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -23733,31 +23734,31 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pefe%20-%20The%20Pet%20Cafe%2C%20Lokhandwala%20Complex%2C%20Shop%204%2F5%20Ohh%20My%20Dog%2C%20Clanfield%2C%20Opposite%20Ashoka%20Academy%2C%20Lokhandwala%20Complex%2C%20Andheri%20West%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in Lokhandwala Complex, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Lokhandwala Complex. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
-        "wifi": null,
+        "wifi": 2.4,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": 2.9,
         "work": null
       },
       "attrs": {
-        "wifi": null,
+        "wifi": "Reported",
         "charging": null,
         "chargingNote": null,
         "noise": null,
-        "seating": null,
+        "seating": "Some tables",
         "seatingStyles": null,
         "stay": null,
         "peakCrowd": null,
         "avgFoodCost": null
       },
       "evidence": {
-        "wifi": null,
+        "wifi": "“Seating available Outdoor seating Wifi” (magicpin.in)",
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": "“It's a small and comfortable place with all these cute doggies going around, sitting and sleeping.” (magicpin.in)",
         "work": null
       },
       "toggles": [],
@@ -23765,7 +23766,7 @@
       "sources": [
         "magicpin.in"
       ],
-      "lastVerifiedAt": "2026-12-19",
+      "lastVerifiedAt": "2026-12-22",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -23835,21 +23836,21 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Gratitude%20House%2C%20Sherly%20Rajan%20Road%2C%20Ground%20Floor%2C%20G-1%20%26%20G-2%2C%20Church%20Building%2C%20St%20Xavier%20Court%2C%20Sherly%20Rajan%20Rd%2C%20Rizvi%20Complex%2C%20Bandra%20West",
       "openingHours": null,
-      "editorialNote": "A cafe in Sherly Rajan Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Sherly Rajan Road. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
         "charging": null,
-        "quiet": null,
-        "seating": null,
+        "quiet": 3.4,
+        "seating": 3.3,
         "work": null
       },
       "attrs": {
         "wifi": null,
         "charging": null,
         "chargingNote": null,
-        "noise": null,
-        "seating": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
         "seatingStyles": null,
         "stay": null,
         "peakCrowd": null,
@@ -23858,16 +23859,17 @@
       "evidence": {
         "wifi": null,
         "charging": null,
-        "quiet": null,
-        "seating": null,
+        "quiet": "“This cafe is located in Bandra, in a peaceful environment.” (wanderlog.com)",
+        "seating": "“has indoor and outdoor seating with lo-if music.” (wanderlog.com)",
         "work": null
       },
       "toggles": [],
       "tags": [],
       "sources": [
-        "thebetterindia.com"
+        "thebetterindia.com",
+        "wanderlog.com"
       ],
-      "lastVerifiedAt": "2026-12-19",
+      "lastVerifiedAt": "2026-12-22",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -23886,13 +23888,13 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bambai%20Nazariya%2C%20Aram%20Nagar%2C%2030%2C%20Aram%20Nagar%20Part%202%2C%20Jeet%20Nagar%2C%20Versova%2C%20Andheri%20West",
       "openingHours": null,
-      "editorialNote": "A cafe in Aram Nagar, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Aram Nagar. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": 2.4,
         "work": null
       },
       "attrs": {
@@ -23900,7 +23902,7 @@
         "charging": null,
         "chargingNote": null,
         "noise": null,
-        "seating": null,
+        "seating": "Limited",
         "seatingStyles": null,
         "stay": null,
         "peakCrowd": null,
@@ -23910,15 +23912,16 @@
         "wifi": null,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": "“The outdoor seating area has two small tables, some greens, and a blackboard” (localsamosa.com)",
         "work": null
       },
       "toggles": [],
       "tags": [],
       "sources": [
-        "thebetterindia.com"
+        "thebetterindia.com",
+        "localsamosa.com"
       ],
-      "lastVerifiedAt": "2026-12-19",
+      "lastVerifiedAt": "2026-12-22",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -23940,14 +23943,14 @@
       "editorialNote": "A cafe in SV Road. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
-        "wifi": null,
+        "wifi": 2.8,
         "charging": null,
         "quiet": 1.5,
         "seating": null,
         "work": null
       },
       "attrs": {
-        "wifi": null,
+        "wifi": "Reported",
         "charging": null,
         "chargingNote": null,
         "noise": "Loud",
@@ -23958,7 +23961,7 @@
         "avgFoodCost": null
       },
       "evidence": {
-        "wifi": null,
+        "wifi": "“Reservation available Free wifi Smoking area” (swiggy.com)",
         "charging": null,
         "quiet": "“it was loud anyway” (district.in)",
         "seating": null,
@@ -23968,9 +23971,10 @@
       "tags": [],
       "sources": [
         "thebetterindia.com",
-        "district.in"
+        "district.in",
+        "swiggy.com"
       ],
-      "lastVerifiedAt": "2026-12-19",
+      "lastVerifiedAt": "2026-12-22",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -23989,13 +23993,13 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Arpan%2C%20Juhu%2C%20Shop%2020%2C%20Juhu%20Ruturaj%20CHS%2C%20Opposite%20SNDT%20Women%27s%20University%2C%20Juhu",
       "openingHours": null,
-      "editorialNote": "A cafe in Juhu, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Juhu. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": 2.3,
         "work": null
       },
       "attrs": {
@@ -24003,7 +24007,7 @@
         "charging": null,
         "chargingNote": null,
         "noise": null,
-        "seating": null,
+        "seating": "Limited",
         "seatingStyles": null,
         "stay": null,
         "peakCrowd": null,
@@ -24013,15 +24017,16 @@
         "wifi": null,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": "“Cafe Arpan lies ahead wrapped in a vintage blue blanket, engulfed in cutesy lil space.” (knocksense.com)",
         "work": null
       },
       "toggles": [],
       "tags": [],
       "sources": [
-        "thebetterindia.com"
+        "thebetterindia.com",
+        "knocksense.com"
       ],
-      "lastVerifiedAt": "2026-12-19",
+      "lastVerifiedAt": "2026-12-22",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -24040,7 +24045,218 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Light%20House%20Cafe%2C%20Worli%2C%20Sunville%20Banquets%2C%20Ground%20Floor%2C%209%2C%20Dr.%20Annie%20Besant%20Road%2C%20Worli%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in Worli, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Worli. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.2,
+        "seating": 2.9,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“The atmosphere was relaxed, the place wasn’t crowded, and the servers were friendly and attentive.” (wanderlog.com)",
+        "seating": "“The restaurant is decent in size with indoor and outdoor Non AC section available for seating.” (wanderlog.com)",
+        "work": "“During the day, it's also a great place to work from” (wanderlog.com)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "lbb.in",
+        "wanderlog.com"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.2,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "janu-by-blondie-juhu",
+      "name": "Janu by Blondie, Juhu",
+      "area": "andheri-juhu",
+      "neighborhood": "Juhu",
+      "address": "CTS 1004, Plot 5, Shivaji Nagar, Juhu Tara Road, Juhu, Mumbai",
+      "latitude": 19.104728,
+      "longitude": 72.827027,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Janu%20by%20Blondie%2C%20Juhu%2C%20CTS%201004%2C%20Plot%205%2C%20Shivaji%20Nagar%2C%20Juhu%20Tara%20Road%2C%20Juhu%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Juhu. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2,
+        "seating": 3.6,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Loud",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“For a place that seems to attract a decent crowd, this is a very poor way of managing customers.” (district.in)",
+        "seating": "“It packs energy and is inviting and warm, with comfortable seating for 150, set around archways and beneath colourful pendant lights.” (manifestmagazine.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "freepressjournal.in",
+        "manifestmagazine.in"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "mazi-coffee-bar-kitchen-santacruz-west",
+      "name": "MAZI - Coffee Bar & Kitchen, Santacruz West",
+      "area": "andheri-juhu",
+      "neighborhood": "Santacruz West",
+      "address": "27C, Sujata Rajpipla CHS, Juhu Tara Rd, Hasmukh Nagar, Santacruz West, Mumbai",
+      "latitude": 19.084229,
+      "longitude": 72.836288,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=MAZI%20-%20Coffee%20Bar%20%26%20Kitchen%2C%20Santacruz%20West%2C%2027C%2C%20Sujata%20Rajpipla%20CHS%2C%20Juhu%20Tara%20Rd%2C%20Hasmukh%20Nagar%2C%20Santacruz%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Santacruz West. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2.9,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“The cloudy, rainy weather outside perfectly contrasted with the warm, bustling atmosphere inside, elevating the experience further.” (curlytales.com)",
+        "seating": "“We took our seats and relished the cosy ambience of the cafe against the pelting rains outside.” (curlytales.com)",
+        "work": "“Mazi is a place where one can chill alone with a book or laptop or as the place suggests, chillax with friends and have fun.” (freepressjournal.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "curlytales.com",
+        "freepressjournal.in"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.2,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "aegyo-cafe-bakehouse-santacruz-west",
+      "name": "Aegyo Cafe & Bakehouse, Santacruz West",
+      "area": "andheri-juhu",
+      "neighborhood": "Santacruz West",
+      "address": "Shop 2, 65 F, Gurukripa Plot, Main Avenue, Vithaldas Nagar, Santacruz West, Mumbai",
+      "latitude": 19.0847,
+      "longitude": 72.83749,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Aegyo%20Cafe%20%26%20Bakehouse%2C%20Santacruz%20West%2C%20Shop%202%2C%2065%20F%2C%20Gurukripa%20Plot%2C%20Main%20Avenue%2C%20Vithaldas%20Nagar%2C%20Santacruz%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Santacruz West. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 2.8,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“The newest on the block, Aegyo Cafe & Bakehouse, is in a quiet lane in Santacruz West.” (midday-re.vercel.app)",
+        "seating": "“It is essentially a small eatery with a cosy indoor and outdoor setup - perfect for pleasant evenings.” (knocksense.com)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "midday-re.vercel.app",
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cacaote-khar-west",
+      "name": "Cacaoté, Khar West",
+      "area": "andheri-juhu",
+      "neighborhood": "Khar West",
+      "address": "Ground Floor, Gabbana House Apartment, 15th Road, near Chitrakar Dhurandhar Road, Khar West, Mumbai, Maharashtra 400052",
+      "latitude": 19.066869,
+      "longitude": 72.831841,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cacaot%C3%A9%2C%20Khar%20West%2C%20Ground%20Floor%2C%20Gabbana%20House%20Apartment%2C%2015th%20Road%2C%20near%20Chitrakar%20Dhurandhar%20Road%2C%20Khar%20West%2C%20Mumbai%2C%20Maharashtra%20400052",
+      "openingHours": null,
+      "editorialNote": "A cafe in Khar West, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
@@ -24070,12 +24286,322 @@
       "toggles": [],
       "tags": [],
       "sources": [
-        "lbb.in"
+        "boldoutline.in"
       ],
-      "lastVerifiedAt": "2026-12-19",
+      "lastVerifiedAt": "2026-12-22",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "blue-tokai-coffee-roasters-oshiwara",
+      "name": "Blue Tokai Coffee Roasters, Oshiwara",
+      "area": "andheri-juhu",
+      "neighborhood": "Oshiwara, Andheri West",
+      "address": "Unit No 1 to 4, GF, The Park Residence, Oshiwara, Andheri, Mumbai - 400053",
+      "latitude": 19.146636,
+      "longitude": 72.829139,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Blue%20Tokai%20Coffee%20Roasters%2C%20Oshiwara%2C%20Unit%20No%201%20to%204%2C%20GF%2C%20The%20Park%20Residence%2C%20Oshiwara%2C%20Andheri%2C%20Mumbai%20-%20400053",
+      "openingHours": null,
+      "editorialNote": "A cafe in Oshiwara. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“It’s a wonderful space, with great staff and yummy food.” (district.in)",
+        "work": "“Rishi, Mukesh, Kartik and Lara they have all made the experience of working n spending time here.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "stores.bluetokaicoffee.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "blue-tokai-coffee-roasters-mahakali-caves-road",
+      "name": "Blue Tokai Coffee Roasters, Mahakali Caves Road",
+      "area": "andheri-juhu",
+      "neighborhood": "Mahakali Caves Road, Andheri East",
+      "address": "Shop No 8, G8 Duplex, Mahakali Cave Rd, PN 6/7, Old Mahal Indl Estate, Andheri E, Mumbai - 400093",
+      "latitude": 19.1323,
+      "longitude": 72.873879,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Blue%20Tokai%20Coffee%20Roasters%2C%20Mahakali%20Caves%20Road%2C%20Shop%20No%208%2C%20G8%20Duplex%2C%20Mahakali%20Cave%20Rd%2C%20PN%206%2F7%2C%20Old%20Mahal%20Indl%20Estate%2C%20Andheri%20E%2C%20Mumbai%20-%20400093",
+      "openingHours": null,
+      "editorialNote": "A cafe in Mahakali Caves Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "stores.bluetokaicoffee.com"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-third-spot-ic-colony",
+      "name": "The Third Spot, IC Colony",
+      "area": "malad-borivali",
+      "neighborhood": "IC Colony, Borivali West",
+      "address": "Saana CHS, IC Colony, Holy Cross Road, Borivali West, Mumbai",
+      "latitude": 19.246235,
+      "longitude": 72.849913,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Third%20Spot%2C%20IC%20Colony%2C%20Saana%20CHS%2C%20IC%20Colony%2C%20Holy%20Cross%20Road%2C%20Borivali%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in IC Colony. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3,
+        "seating": 2.4,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“music wasn't too loud so it was easy to have a conversation” (district.in)",
+        "seating": "“They have focused only on ambiance but the truth is sitting is not comfortable.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "katha-coffee-mahim",
+      "name": "Katha Coffee, Mahim",
+      "area": "central-mumbai",
+      "neighborhood": "Mahim",
+      "address": "Plot 314, Ground Floor, Fair Land, New Mogal Lane, Chhatrapati Shivaji Maharaj Marg, Mahim, Mumbai",
+      "latitude": 19.042314,
+      "longitude": 72.839834,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Katha%20Coffee%2C%20Mahim%2C%20Plot%20314%2C%20Ground%20Floor%2C%20Fair%20Land%2C%20New%20Mogal%20Lane%2C%20Chhatrapati%20Shivaji%20Maharaj%20Marg%2C%20Mahim%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Mahim. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 2.2,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“The space is quite small, but that only adds to its charm.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "steamy-mugs-tilak-nagar",
+      "name": "Steamy Mugs, Tilak Nagar",
+      "area": "eastern-suburbs",
+      "neighborhood": "Tilak Nagar, Chembur",
+      "address": "Shop 1, Building 11, Pushpanjali CHS, Tilak Nagar, Near Sahyadri Ground, Chembur, Mumbai",
+      "latitude": 19.069238,
+      "longitude": 72.897846,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Steamy%20Mugs%2C%20Tilak%20Nagar%2C%20Shop%201%2C%20Building%2011%2C%20Pushpanjali%20CHS%2C%20Tilak%20Nagar%2C%20Near%20Sahyadri%20Ground%2C%20Chembur%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Tilak Nagar. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3,
+        "charging": null,
+        "quiet": null,
+        "seating": 1.8,
+        "work": null
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“They also have free WiFi, books, cosy interiors, and provide great service.” (lbb.in)",
+        "charging": null,
+        "quiet": null,
+        "seating": "“You need to reserve a table, there is parking space available and seating can be an issue since it is a small cafe.” (lbb.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "lbb.in"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "blue-tokai-coffee-roasters-diamond-garden",
+      "name": "Blue Tokai Coffee Roasters, Diamond Garden",
+      "area": "eastern-suburbs",
+      "neighborhood": "Diamond Garden, Chembur",
+      "address": "Basement & Gr Floor, Madhuram Bungalow, 8th Road, Chembur, Mumbai - 400071",
+      "latitude": 19.053128,
+      "longitude": 72.900482,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Blue%20Tokai%20Coffee%20Roasters%2C%20Diamond%20Garden%2C%20Basement%20%26%20Gr%20Floor%2C%20Madhuram%20Bungalow%2C%208th%20Road%2C%20Chembur%2C%20Mumbai%20-%20400071",
+      "openingHours": null,
+      "editorialNote": "A cafe in Diamond Garden. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3.4,
+        "charging": null,
+        "quiet": 3.5,
+        "seating": null,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": "Fast",
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": null,
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“Has an large sitting area 100 mbps wifi speed” (wanderlog.com)",
+        "charging": null,
+        "quiet": "“Located in a very calm place.” (wanderlog.com)",
+        "seating": null,
+        "work": "“great place if you wanna work, you might feel out of space if you just want to chill” (stores.bluetokaicoffee.com)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "stores.bluetokaicoffee.com",
+        "wanderlog.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-22",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.4,
       "images": [],
       "menuUrl": null
     }
