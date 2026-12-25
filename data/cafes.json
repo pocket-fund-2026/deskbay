@@ -24104,7 +24104,7 @@
         "charging": null,
         "quiet": 2,
         "seating": 3.6,
-        "work": null
+        "work": 3
       },
       "attrs": {
         "wifi": null,
@@ -24113,7 +24113,7 @@
         "noise": "Loud",
         "seating": "Some tables",
         "seatingStyles": null,
-        "stay": null,
+        "stay": "medium",
         "peakCrowd": null,
         "avgFoodCost": null
       },
@@ -24122,19 +24122,20 @@
         "charging": null,
         "quiet": "“For a place that seems to attract a decent crowd, this is a very poor way of managing customers.” (district.in)",
         "seating": "“It packs energy and is inviting and warm, with comfortable seating for 150, set around archways and beneath colourful pendant lights.” (manifestmagazine.in)",
-        "work": null
+        "work": "“The result is a space that feels equally inviting for a solo coffee break, a work meeting or an evening catch-up” (t2online.in)"
       },
       "toggles": [],
       "tags": [],
       "sources": [
         "district.in",
         "freepressjournal.in",
-        "manifestmagazine.in"
+        "manifestmagazine.in",
+        "t2online.in"
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-25",
       "publicRating": null,
       "synthesis": null,
-      "workability": null,
+      "workability": 2.9,
       "images": [],
       "menuUrl": null
     },
@@ -24466,37 +24467,38 @@
       "scores": {
         "wifi": null,
         "charging": null,
-        "quiet": null,
+        "quiet": 3.4,
         "seating": 2.2,
-        "work": null
+        "work": 3.4
       },
       "attrs": {
         "wifi": null,
         "charging": null,
         "chargingNote": null,
-        "noise": null,
+        "noise": "Quiet",
         "seating": "Limited",
         "seatingStyles": null,
-        "stay": null,
+        "stay": "long",
         "peakCrowd": null,
         "avgFoodCost": null
       },
       "evidence": {
         "wifi": null,
         "charging": null,
-        "quiet": null,
+        "quiet": "“Instead of loud chatter or over-designed interiors” (oteats.outlooktraveller.com)",
         "seating": "“The space is quite small, but that only adds to its charm.” (district.in)",
-        "work": null
+        "work": "“where you could spend hours reading, journaling, making plans with friends” (oteats.outlooktraveller.com)"
       },
       "toggles": [],
       "tags": [],
       "sources": [
-        "district.in"
+        "district.in",
+        "oteats.outlooktraveller.com"
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-25",
       "publicRating": null,
       "synthesis": null,
-      "workability": null,
+      "workability": 3,
       "images": [],
       "menuUrl": null
     },
@@ -24602,6 +24604,520 @@
       "publicRating": null,
       "synthesis": null,
       "workability": 3.4,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "paashh-cafe-carter-road",
+      "name": "Paashh Café, Carter Road",
+      "area": "bandra",
+      "neighborhood": "Carter Road, Bandra West",
+      "address": "Cecilia Shelter, Off Cater Road, Bandra",
+      "latitude": 19.062061,
+      "longitude": 72.822482,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Paashh%20Caf%C3%A9%2C%20Carter%20Road%2C%20Cecilia%20Shelter%2C%20Off%20Cater%20Road%2C%20Bandra",
+      "openingHours": null,
+      "editorialNote": "A cafe in Carter Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-pibatie-veera-desai",
+      "name": "Cafe Pibatie, Veera Desai",
+      "area": "andheri-juhu",
+      "neighborhood": "Veera Desai, Andheri West",
+      "address": "2, Ground Floor, Anushka Building, Andheri West",
+      "latitude": 19.139782,
+      "longitude": 72.837056,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Pibatie%2C%20Veera%20Desai%2C%202%2C%20Ground%20Floor%2C%20Anushka%20Building%2C%20Andheri%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Veera Desai. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.4,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“The space is full of charm—ivory walls, photogenic corners, and a warm, laid-back vibe perfect for catching up with mates, grabbing a solo coffee, or enjoying a lazy date night.” (knocksense.com)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "basque-by-breve-chapel-road",
+      "name": "Basque by Breve, Chapel Road",
+      "area": "bandra",
+      "neighborhood": "Chapel Road, Bandra West",
+      "address": "Shop 7, Pearl Haven CHS Ltd, 86, Chapel Road, St Sebastian Colony, Bandra West",
+      "latitude": 19.05046,
+      "longitude": 72.82669,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Basque%20by%20Breve%2C%20Chapel%20Road%2C%20Shop%207%2C%20Pearl%20Haven%20CHS%20Ltd%2C%2086%2C%20Chapel%20Road%2C%20St%20Sebastian%20Colony%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chapel Road. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2.4,
+        "seating": 2.4,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“The cozy café vibe works, though it can feel a bit cramped when crowded.” (district.in)",
+        "seating": "“The cozy café vibe works, though it can feel a bit cramped when crowded.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "knocksense.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "ettarra-coffee-house-turner-road",
+      "name": "Ettarra Coffee House, Turner Road",
+      "area": "bandra",
+      "neighborhood": "Turner Road, Bandra West",
+      "address": "Notan Plaza, 898, Turner Road, Bandra West",
+      "latitude": 19.05965,
+      "longitude": 72.83192,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ettarra%20Coffee%20House%2C%20Turner%20Road%2C%20Notan%20Plaza%2C%20898%2C%20Turner%20Road%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Turner Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "mahabi-pali-mala-road",
+      "name": "Mahabi, Pali Mala Road",
+      "area": "bandra",
+      "neighborhood": "Pali Mala Road, Bandra West",
+      "address": "Shop no 3, Pali Mala Road, Bandra West",
+      "latitude": 19.062785,
+      "longitude": 72.829391,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mahabi%2C%20Pali%20Mala%20Road%2C%20Shop%20no%203%2C%20Pali%20Mala%20Road%2C%20Bandra%20West",
+      "openingHours": null,
+      "editorialNote": "A cafe in Pali Mala Road, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "harajuku-bakehouse-jio-world-drive",
+      "name": "Harajuku Bakehouse, Jio World Drive",
+      "area": "bkc",
+      "neighborhood": "Jio World Drive, BKC",
+      "address": "Second Floor, Jio World Drive, Unit No. S-03, CTS No. 629, Bandra Kurla Complex, Bandra East",
+      "latitude": 19.053541,
+      "longitude": 72.850835,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Harajuku%20Bakehouse%2C%20Jio%20World%20Drive%2C%20Second%20Floor%2C%20Jio%20World%20Drive%2C%20Unit%20No.%20S-03%2C%20CTS%20No.%20629%2C%20Bandra%20Kurla%20Complex%2C%20Bandra%20East",
+      "openingHours": null,
+      "editorialNote": "A cafe in Jio World Drive. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 1.9,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“Next door, Harajuku Bakehouse welcomes you into a 14-seater slice of pastel paradise.” (sugermint.com)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "thelabmagofficial.com",
+        "curlytales.com",
+        "sugermint.com"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "bombay-brews-vasant-vihar",
+      "name": "Bombay Brews, Vasant Vihar",
+      "area": "thane",
+      "neighborhood": "Vasant Vihar, Thane West",
+      "address": "Emerald Plaza, Shop 11, Block 1, Hiranandani Meadows, Vasant Vihar, Thane West, Maharashtra",
+      "latitude": 19.22249,
+      "longitude": 72.966342,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bombay%20Brews%2C%20Vasant%20Vihar%2C%20Emerald%20Plaza%2C%20Shop%2011%2C%20Block%201%2C%20Hiranandani%20Meadows%2C%20Vasant%20Vihar%2C%20Thane%20West%2C%20Maharashtra",
+      "openingHours": null,
+      "editorialNote": "A cafe in Vasant Vihar. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2.9,
+        "seating": 2.2,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“With friendly music, cozy ambience, and relaxed vibes, this Thane café has all the ingredients to make you feel at home, almost instantly.” (lbb.in)",
+        "seating": "“With two odd tables kept outside, the café inside can house about 12-15 people.” (lbb.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "lbb.in"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-toh-motilal-nagar",
+      "name": "Cafe Toh, Motilal Nagar",
+      "area": "malad-borivali",
+      "neighborhood": "Motilal Nagar, Goregaon West",
+      "address": "47/48, Ekta Tripoli, 6 Siddharth Nagar, Motilal Nagar 1, Goregaon West, Mumbai",
+      "latitude": 19.158874,
+      "longitude": 72.840303,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Toh%2C%20Motilal%20Nagar%2C%2047%2F48%2C%20Ekta%20Tripoli%2C%206%20Siddharth%20Nagar%2C%20Motilal%20Nagar%201%2C%20Goregaon%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Motilal Nagar. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 3.1,
+        "work": 3.3
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Cozy cafe in a quiet lane, Amazing food great coffee, beautiful presentation.. must visit” (district.in)",
+        "seating": "“The café has beautiful curved interiors with a cozy and aesthetic vibe” (district.in)",
+        "work": "“The overall ambiance makes this place perfect for casual meetups, work sessions, or celebrations with friends.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.3,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-koffee-works-chembur",
+      "name": "The Koffee Works, Chembur",
+      "area": "eastern-suburbs",
+      "neighborhood": "Chembur",
+      "address": "Sri Sunder CHS, Ground Floor, Shop 15, Sion Trombay Road, Chembur, Mumbai",
+      "latitude": 19.053972,
+      "longitude": 72.887911,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Koffee%20Works%2C%20Chembur%2C%20Sri%20Sunder%20CHS%2C%20Ground%20Floor%2C%20Shop%2015%2C%20Sion%20Trombay%20Road%2C%20Chembur%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chembur. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 2.7,
+        "work": 3.3
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Quiet and cosy, this could be a perfect place to sit and read a book or work privately.” (kodagufirst.in)",
+        "seating": "“The 25-seater could be a chip off your living room.” (kodagufirst.in)",
+        "work": "“Quiet and cosy, this could be a perfect place to sit and read a book or work privately.” (kodagufirst.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "lbb.in",
+        "kodagufirst.in"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.1,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "mogo-slowbar-asian-bake-house-mahim-west",
+      "name": "Mogo - Slowbar & Asian Bake House, Mahim West",
+      "area": "central-mumbai",
+      "neighborhood": "Mahim West",
+      "address": "Shop No 96, Jehangir Baug, Swatantryaveer Savarkar Road, Mahim West, Mahim, Mumbai, Maharashtra",
+      "latitude": 19.040663,
+      "longitude": 72.846604,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mogo%20-%20Slowbar%20%26%20Asian%20Bake%20House%2C%20Mahim%20West%2C%20Shop%20No%2096%2C%20Jehangir%20Baug%2C%20Swatantryaveer%20Savarkar%20Road%2C%20Mahim%20West%2C%20Mahim%2C%20Mumbai%2C%20Maharashtra",
+      "openingHours": null,
+      "editorialNote": "A cafe in Mahim West, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "swiggy.com"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
       "images": [],
       "menuUrl": null
     }
