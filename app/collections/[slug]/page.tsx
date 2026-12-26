@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AREAS, CAFES } from "@/lib/cafes";
 import { COLLECTIONS, collectionCafes, getCollection } from "@/lib/collections";
+import { fitDesc, pageTitle } from "@/lib/meta";
 import { tier } from "@/lib/scoreTier";
 import PinBadge from "@/components/PinBadge";
 import Footer from "@/components/Footer";
@@ -22,13 +23,17 @@ export async function generateMetadata({
   const { slug } = await params;
   const collection = getCollection(slug);
   if (!collection) return {};
+  const description = fitDesc(collection.description, [
+    `${collectionCafes(collection).length} cafes listed, with every finding cited.`,
+    "See each one's area and workability score.",
+  ]);
   return {
-    title: collection.title,
-    description: collection.description,
+    title: pageTitle(collection.title),
+    description,
     alternates: { canonical: `/collections/${collection.slug}` },
     openGraph: {
       title: `${collection.title} · Bombay Cafe Map`,
-      description: collection.description,
+      description,
       url: `${SITE_URL}/collections/${collection.slug}`,
       type: "website",
       images: ["/opengraph-image"],

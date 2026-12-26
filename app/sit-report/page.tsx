@@ -6,7 +6,7 @@ import { EDITIONS } from "@/lib/sitReport";
 
 const SITE_URL = "https://bombaycafemap.com";
 const TITLE = "The Sit Report: a free weekly Mumbai cafe newsletter";
-const DESCRIPTION = "A free weekly email from Bombay Cafe Map: a new theme every Thursday, with Mumbai cafes ranked for working on wifi, power, quiet and seating. Cited, never guessed.";
+const DESCRIPTION = "A free weekly email from Bombay Cafe Map: a new theme each Thursday, with Mumbai cafes ranked for working on wifi, power, quiet and seating. Never guessed.";
 
 export const metadata: Metadata = {
   title: TITLE,

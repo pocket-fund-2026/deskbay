@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AREAS, CAFES, FACTORS, type AreaSlug } from "@/lib/cafes";
 import { getApprovedCafes } from "@/lib/submissions";
+import { fitDesc } from "@/lib/meta";
 import MumbaiScreen from "./MumbaiScreen";
 
 export const dynamic = "force-dynamic";
@@ -23,10 +24,12 @@ export async function generateMetadata({
     area === "all"
       ? "Mumbai: cafes you can work from"
       : `${AREAS[area].name}: cafes you can work from`;
-  const description =
+  const count = area === "all" ? CAFES.length : CAFES.filter((c) => c.area === area).length;
+  const base =
     area === "all"
       ? "Cafes across Mumbai ranked on wifi, power outlets, noise and seating. Find one you can actually work from."
       : `Every work-friendly cafe in ${AREAS[area].name}, Mumbai, ranked on wifi, power outlets, noise and seating.`;
+  const description = fitDesc(base, [`${count} cafes on the map, with every finding cited.`, "See scores, addresses and hours."]);
   const path = area === "all" ? "/mumbai" : `/mumbai?area=${area}`;
 
   return {

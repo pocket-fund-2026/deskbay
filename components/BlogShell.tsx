@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getPost } from "@/lib/blog";
+import { fitDesc, pageTitle } from "@/lib/meta";
 import CoffeeHero from "@/components/CoffeeHero";
 import ReadingProgress from "@/components/ReadingProgress";
 import ThemeToggle from "@/components/ThemeToggle";
@@ -10,13 +11,14 @@ const SITE_URL = "https://bombaycafemap.com";
 
 export function postMetadata(slug: string): Metadata {
   const post = getPost(slug)!;
+  const description = fitDesc(post.description);
   return {
-    title: post.title,
-    description: post.description,
+    title: pageTitle(post.title),
+    description,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
       title: `${post.title} · Bombay Cafe Map`,
-      description: post.description,
+      description,
       url: `${SITE_URL}/blog/${slug}`,
       type: "article",
       publishedTime: post.date,
@@ -25,7 +27,7 @@ export function postMetadata(slug: string): Metadata {
     twitter: {
       card: "summary_large_image",
       title: `${post.title} · Bombay Cafe Map`,
-      description: post.description,
+      description,
       images: ["/opengraph-image"],
     },
   };

@@ -31,7 +31,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "whats-new-in-mumbais-cafe-scene",
     title: "What's new in Mumbai's cafe scene",
     description:
-      "Recent openings, expansions and where the city's specialty coffee culture is heading, with sources.",
+      "Recent Mumbai cafe openings, expansions and where the city's specialty coffee culture is heading, with a source for each claim.",
     date: "2026-09-01",
     lastUpdated: "2026-09-28",
     readingTime: "5 min read",
@@ -49,7 +49,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "best-cafes-to-work-from-in-south-bombay",
     title: "The best cafes to work from in South Bombay",
     description:
-      "133 cafes across Fort, Colaba, Ballard Estate and Nariman Point — our scored, cited ranking of which ones actually hold up for a work session.",
+      "133 cafes across Fort, Colaba, Ballard Estate and Nariman Point — our scored, cited ranking of which ones hold up for a work session.",
     date: "2026-09-24",
     lastUpdated: "2026-10-15",
     readingTime: "5 min read",
@@ -58,7 +58,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "best-cafes-to-work-from-in-eastern-suburbs",
     title: "The best cafes to work from in the Eastern Suburbs",
     description:
-      "Powai's lakeside cafes anchor a scene now spreading through Ghatkopar, Chembur and Mulund — our scored, cited ranking of which ones actually hold up for a work session.",
+      "Powai's lakeside cafes anchor a scene spreading through Ghatkopar, Chembur and Mulund — our scored, cited ranking of which ones hold up for a work session.",
     date: "2026-09-25",
     lastUpdated: "2026-10-15",
     readingTime: "5 min read",
@@ -76,7 +76,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "best-cafes-to-work-from-in-andheri-juhu",
     title: "The best cafes to work from in Andheri & Juhu",
     description:
-      "The widest stretch of cafes on the map, from airport-adjacent chains to film-crowd regulars — our scored, cited ranking of which ones actually hold up for a work session.",
+      "The widest stretch of cafes on the map, from airport-adjacent chains to film-crowd regulars — our scored, cited ranking of which ones hold up for a work session.",
     date: "2026-09-28",
     lastUpdated: "2026-10-15",
     readingTime: "5 min read",
@@ -110,7 +110,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "best-cafes-to-work-from-in-navi-mumbai",
     title: "The best cafes to work from in Navi Mumbai",
     description:
-      "Planned-city cafes across Vashi, Nerul, Belapur and Kharghar — our scored, cited ranking of where to actually get work done, based on evidence rather than star ratings.",
+      "Planned-city cafes across Vashi, Nerul, Belapur and Kharghar — our scored, cited ranking of where to actually get work done, from evidence, not star ratings.",
     date: "2026-10-16",
     readingTime: "5 min read",
   },
@@ -118,7 +118,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "best-cafes-with-wifi-in-mumbai",
     title: "Best Cafes With WiFi in Mumbai (Sourced)",
     description:
-      "Which Mumbai cafes have wifi you can work on? Every wifi claim below names who made it, from a cafe's own site to Wikipedia, and we say what we could not verify.",
+      "Which Mumbai cafes have wifi you can work on? Every wifi claim below names who made it, from a cafe's own site to Wikipedia, and what we could not verify.",
     date: "2026-10-14",
     lastUpdated: "2026-10-15",
     readingTime: "4 min read",

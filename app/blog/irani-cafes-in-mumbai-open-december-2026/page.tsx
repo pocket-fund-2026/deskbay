@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Metadata } from "next";
+import { postMetadata } from "@/components/BlogShell";
 import { getPost } from "@/lib/blog";
 import CoffeeHero from "@/components/CoffeeHero";
 import ThemeToggle from "@/components/ThemeToggle";
@@ -8,24 +8,7 @@ import ThemeToggle from "@/components/ThemeToggle";
 const SITE_URL = "https://bombaycafemap.com";
 const post = getPost("irani-cafes-in-mumbai-open-december-2026")!;
 
-export const metadata: Metadata = {
-  title: post.title,
-  description: post.description,
-  alternates: { canonical: `/blog/${post.slug}` },
-  openGraph: {
-    title: `${post.title} · Bombay Cafe Map`,
-    description: post.description,
-    url: `${SITE_URL}/blog/${post.slug}`,
-    type: "article",
-    images: ["/opengraph-image"],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: `${post.title} · Bombay Cafe Map`,
-    description: post.description,
-    images: ["/opengraph-image"],
-  },
-};
+export const metadata = postMetadata(post.slug);
 
 const articleLd = {
   "@context": "https://schema.org",

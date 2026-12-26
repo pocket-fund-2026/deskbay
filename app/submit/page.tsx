@@ -5,7 +5,7 @@ import ThemeToggle from "@/components/ThemeToggle";
 
 const SITE_URL = "https://bombaycafemap.com";
 const TITLE = "Submit a cafe";
-const DESCRIPTION = "Know a Mumbai cafe that belongs on Bombay Cafe Map? Tell us about it.";
+const DESCRIPTION = "Know a Mumbai cafe that belongs on Bombay Cafe Map? Tell us its name and area, and what it is like to work from: wifi, plug points and seating.";
 
 export const metadata: Metadata = {
   title: TITLE,

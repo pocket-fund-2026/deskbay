@@ -5,7 +5,7 @@ import ThemeToggle from "@/components/ThemeToggle";
 const SITE_URL = "https://bombaycafemap.com";
 const TITLE = "Privacy Policy";
 const DESCRIPTION =
-  "What Bombay Cafe Map collects, why, and what it never does with it: analytics, the optional near-me location check, anonymous votes and comments, and cafe submissions.";
+  "What Bombay Cafe Map collects and why: analytics, the optional near-me location check, anonymous votes and comments, and cafe submissions.";
 
 export const metadata: Metadata = {
   title: TITLE,
