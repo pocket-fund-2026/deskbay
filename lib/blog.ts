@@ -76,7 +76,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "best-cafes-to-work-from-in-andheri-juhu",
     title: "The best cafes to work from in Andheri & Juhu",
     description:
-      "The widest stretch of cafes on the map, from airport-adjacent chains to film-crowd regulars — our scored, cited ranking of which ones hold up for a work session.",
+      "The widest stretch of cafes on the map, from airport-side chains to film-crowd regulars — our scored, cited ranking of which ones hold up for a work session.",
     date: "2026-09-28",
     lastUpdated: "2026-10-15",
     readingTime: "5 min read",
