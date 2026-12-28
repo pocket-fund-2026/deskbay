@@ -24878,14 +24878,14 @@
       "editorialNote": "A cafe in Jio World Drive. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
-        "wifi": null,
+        "wifi": 3,
         "charging": null,
         "quiet": null,
         "seating": 1.9,
         "work": null
       },
       "attrs": {
-        "wifi": null,
+        "wifi": "Reported",
         "charging": null,
         "chargingNote": null,
         "noise": null,
@@ -24896,7 +24896,7 @@
         "avgFoodCost": null
       },
       "evidence": {
-        "wifi": null,
+        "wifi": "“Reservation available Free wifi SwiggyPay accepted” (swiggy.com)",
         "charging": null,
         "quiet": null,
         "seating": "“Next door, Harajuku Bakehouse welcomes you into a 14-seater slice of pastel paradise.” (sugermint.com)",
@@ -24907,9 +24907,10 @@
       "sources": [
         "thelabmagofficial.com",
         "curlytales.com",
-        "sugermint.com"
+        "sugermint.com",
+        "swiggy.com"
       ],
-      "lastVerifiedAt": "2026-12-25",
+      "lastVerifiedAt": "2026-12-28",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -25082,7 +25083,112 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mogo%20-%20Slowbar%20%26%20Asian%20Bake%20House%2C%20Mahim%20West%2C%20Shop%20No%2096%2C%20Jehangir%20Baug%2C%20Swatantryaveer%20Savarkar%20Road%2C%20Mahim%20West%2C%20Mahim%2C%20Mumbai%2C%20Maharashtra",
       "openingHours": null,
-      "editorialNote": "A cafe in Mahim West, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Mahim West. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": 3
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": "medium",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“Kid-friendly Wi-Fi available Stags allowed” (district.in)",
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": "“Indoor seating Work friendly Kid-friendly” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "swiggy.com",
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "grounded-cafe-bandstand",
+      "name": "Grounded Cafe, Bandstand",
+      "area": "bandra",
+      "neighborhood": "Bandstand, Bandra West",
+      "address": "1, 41, Natalwalla Bungalow, B J Road, Bandstand, Bandra West, Mumbai",
+      "latitude": 19.047759,
+      "longitude": 72.820792,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Grounded%20Cafe%2C%20Bandstand%2C%201%2C%2041%2C%20Natalwalla%20Bungalow%2C%20B%20J%20Road%2C%20Bandstand%2C%20Bandra%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Bandstand. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2.4,
+        "seating": 3.5,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Visit during off-peak hours to avoid loud music affecting the relaxed vibe” (wanderlog.com)",
+        "seating": "“Outdoor seating is real prime estate for solo workers” (district.in)",
+        "work": "“genuinely welcoming to laptop users.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "wanderlog.com",
+        "knocksense.com"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.1,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "urban-tapri-cafe-versova",
+      "name": "Urban Tapri Cafe, Versova",
+      "area": "andheri-juhu",
+      "neighborhood": "Versova, Andheri West",
+      "address": "Shop 4, Poseidon Cooperative Housing Society, Off Yari Road, Versova, Andheri West, Mumbai",
+      "latitude": 19.131152,
+      "longitude": 72.821977,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Urban%20Tapri%20Cafe%2C%20Versova%2C%20Shop%204%2C%20Poseidon%20Cooperative%20Housing%20Society%2C%20Off%20Yari%20Road%2C%20Versova%2C%20Andheri%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Versova, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
@@ -25112,9 +25218,419 @@
       "toggles": [],
       "tags": [],
       "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "suto-coffee-mahavir-nagar",
+      "name": "Suto Coffee, Mahavir Nagar",
+      "area": "malad-borivali",
+      "neighborhood": "Mahavir Nagar, Kandivali West",
+      "address": "J 25, Shop 7, Icon Heights, Ward R/S, Mahavir Nagar, Boraspada Road, Near Omkar Hospital, Kandivali West, Mumbai",
+      "latitude": 19.21465,
+      "longitude": 72.838989,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Suto%20Coffee%2C%20Mahavir%20Nagar%2C%20J%2025%2C%20Shop%207%2C%20Icon%20Heights%2C%20Ward%20R%2FS%2C%20Mahavir%20Nagar%2C%20Boraspada%20Road%2C%20Near%20Omkar%20Hospital%2C%20Kandivali%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Mahavir Nagar, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "pibatie-haridas-nagar",
+      "name": "Pibatie, Haridas Nagar",
+      "area": "malad-borivali",
+      "neighborhood": "Haridas Nagar, Borivali West",
+      "address": "Shop 1, Avanti B Apartments, Haridas Nagar, Shimpoli Road, Borivali West, Mumbai",
+      "latitude": 19.221639,
+      "longitude": 72.845266,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pibatie%2C%20Haridas%20Nagar%2C%20Shop%201%2C%20Avanti%20B%20Apartments%2C%20Haridas%20Nagar%2C%20Shimpoli%20Road%2C%20Borivali%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Haridas Nagar. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.4,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Quiet",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Our cafe is a calm space made for everyday moments — coffee breaks, easy conversations, and quiet time to yourself.” (pibatiecafe.lovable.app)",
+        "seating": "“This place offered very cozy cafe vibes, along with a decent selection of beverages and munchies.” (district.in)",
+        "work": "“Drop in alone with a book, meet a friend over coffee, or stay through the afternoon with a laptop and a slice of cheesecake.” (pibatiecafe.lovable.app)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "pibatiecafe.lovable.app"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.4,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cocobroma-cafe-babhai-naka",
+      "name": "Cocobroma Cafe, Babhai Naka",
+      "area": "malad-borivali",
+      "neighborhood": "Babhai Naka, Borivali West",
+      "address": "Shop 13, Ground Floor, Nutan Dreams, Babhai Naka, Ward R/C, Near Govind Nagar, Vasant Chougale Road, Borivali West, Mumbai",
+      "latitude": 19.228336,
+      "longitude": 72.848131,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cocobroma%20Cafe%2C%20Babhai%20Naka%2C%20Shop%2013%2C%20Ground%20Floor%2C%20Nutan%20Dreams%2C%20Babhai%20Naka%2C%20Ward%20R%2FC%2C%20Near%20Govind%20Nagar%2C%20Vasant%20Chougale%20Road%2C%20Borivali%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Babhai Naka. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 2.8,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“Dined here and liked the comfortable seating.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-taarush-ic-colony",
+      "name": "Cafe Taarush, IC Colony",
+      "area": "malad-borivali",
+      "neighborhood": "IC Colony, Borivali West",
+      "address": "Shop 1, New Aashiana View Cooperative Housing Society, IC Colony, Ward R/N, Cross Road 3, Borivali West, Mumbai",
+      "latitude": 19.247667,
+      "longitude": 72.847986,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Taarush%2C%20IC%20Colony%2C%20Shop%201%2C%20New%20Aashiana%20View%20Cooperative%20Housing%20Society%2C%20IC%20Colony%2C%20Ward%20R%2FN%2C%20Cross%20Road%203%2C%20Borivali%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in IC Colony, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "california-coffee-cafe-orlem",
+      "name": "California Coffee Cafe, Orlem",
+      "area": "malad-borivali",
+      "neighborhood": "Orlem, Malad West",
+      "address": "Shop 4, 6, Leo Apartment, Sundar Lane, Orlem Marve Road, Malad West, Mumbai",
+      "latitude": 19.194032,
+      "longitude": 72.836515,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=California%20Coffee%20Cafe%2C%20Orlem%2C%20Shop%204%2C%206%2C%20Leo%20Apartment%2C%20Sundar%20Lane%2C%20Orlem%20Marve%20Road%2C%20Malad%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Orlem, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-croffle-guys-matunga-east",
+      "name": "The Croffle Guys, Matunga East",
+      "area": "central-mumbai",
+      "neighborhood": "Matunga East",
+      "address": "Shop 1, Mehta Building, Ward F/N, Road 34, Don Bosco School, Matunga East, Mumbai",
+      "latitude": 19.016893,
+      "longitude": 72.851258,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Croffle%20Guys%2C%20Matunga%20East%2C%20Shop%201%2C%20Mehta%20Building%2C%20Ward%20F%2FN%2C%20Road%2034%2C%20Don%20Bosco%20School%2C%20Matunga%20East%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Matunga East. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": 3.2,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": "Reported",
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": "“Reservation available Free wifi” (swiggy.com)",
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
         "swiggy.com"
       ],
-      "lastVerifiedAt": "2026-12-25",
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "abcoffee-wadala",
+      "name": "abcoffee, Wadala",
+      "area": "central-mumbai",
+      "neighborhood": "Wadala",
+      "address": "Ground Floor, Plot- 164, 165, 166, Siddheya CHS, Nathlal M Parekh Marg, UDCT College, Wadala, Mumbai",
+      "latitude": 19.026919,
+      "longitude": 72.875934,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=abcoffee%2C%20Wadala%2C%20Ground%20Floor%2C%20Plot-%20164%2C%20165%2C%20166%2C%20Siddheya%20CHS%2C%20Nathlal%20M%20Parekh%20Marg%2C%20UDCT%20College%2C%20Wadala%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Wadala. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.4,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“The cozy ambiance, adorned with plush seating and soft lighting, provided the perfect setting” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "birdy-s-bakery-patisserie-chandivali",
+      "name": "Birdy's Bakery & Patisserie, Chandivali",
+      "area": "eastern-suburbs",
+      "neighborhood": "Chandivali, Powai",
+      "address": "Lake Homes Complex, Lake Club, Chandivali Farm Road, Powai, Mumbai",
+      "latitude": 19.11468,
+      "longitude": 72.895471,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Birdy%27s%20Bakery%20%26%20Patisserie%2C%20Chandivali%2C%20Lake%20Homes%20Complex%2C%20Lake%20Club%2C%20Chandivali%20Farm%20Road%2C%20Powai%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Chandivali, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-28",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
