@@ -25349,7 +25349,7 @@
         "charging": null,
         "quiet": null,
         "seating": 2.8,
-        "work": null
+        "work": 3.4
       },
       "attrs": {
         "wifi": null,
@@ -25358,7 +25358,7 @@
         "noise": null,
         "seating": "Some tables",
         "seatingStyles": null,
-        "stay": null,
+        "stay": "long",
         "peakCrowd": null,
         "avgFoodCost": null
       },
@@ -25367,14 +25367,14 @@
         "charging": null,
         "quiet": null,
         "seating": "“Dined here and liked the comfortable seating.” (district.in)",
-        "work": null
+        "work": "“Indoor seating ❖Work friendly” (district.in)"
       },
       "toggles": [],
       "tags": [],
       "sources": [
         "district.in"
       ],
-      "lastVerifiedAt": "2026-12-28",
+      "lastVerifiedAt": "2026-12-31",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -25444,13 +25444,13 @@
       "instagram": null,
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=California%20Coffee%20Cafe%2C%20Orlem%2C%20Shop%204%2C%206%2C%20Leo%20Apartment%2C%20Sundar%20Lane%2C%20Orlem%20Marve%20Road%2C%20Malad%20West%2C%20Mumbai",
       "openingHours": null,
-      "editorialNote": "A cafe in Orlem, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "editorialNote": "A cafe in Orlem. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
       "whyWeRecommend": "",
       "scores": {
         "wifi": null,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": 3.4,
         "work": null
       },
       "attrs": {
@@ -25458,7 +25458,7 @@
         "charging": null,
         "chargingNote": null,
         "noise": null,
-        "seating": null,
+        "seating": "Some tables",
         "seatingStyles": null,
         "stay": null,
         "peakCrowd": null,
@@ -25468,15 +25468,16 @@
         "wifi": null,
         "charging": null,
         "quiet": null,
-        "seating": null,
+        "seating": "“The atmosphere of the cafe was cozy and relaxing, making it a great spot to sit and enjoy a cup of coffee.” (magicpin.in)",
         "work": null
       },
       "toggles": [],
       "tags": [],
       "sources": [
-        "district.in"
+        "district.in",
+        "magicpin.in"
       ],
-      "lastVerifiedAt": "2026-12-28",
+      "lastVerifiedAt": "2026-12-31",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
@@ -25631,6 +25632,520 @@
         "district.in"
       ],
       "lastVerifiedAt": "2026-12-28",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-shayanam-cafe-seven-bungalows",
+      "name": "The Shayanam Cafe, Seven Bungalows",
+      "area": "andheri-juhu",
+      "neighborhood": "Seven Bungalows, Andheri West",
+      "address": "Shop 3, Raheja Complex Road, Gharkul Society, Seven Bunglow, Andheri West, Mumbai, Maharashtra",
+      "latitude": 19.129762,
+      "longitude": 72.821378,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Shayanam%20Cafe%2C%20Seven%20Bungalows%2C%20Shop%203%2C%20Raheja%20Complex%20Road%2C%20Gharkul%20Society%2C%20Seven%20Bunglow%2C%20Andheri%20West%2C%20Mumbai%2C%20Maharashtra",
+      "openingHours": null,
+      "editorialNote": "A cafe in Seven Bungalows, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "swiggy.com"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "the-mumbai-coffee-company-mahavir-nagar",
+      "name": "The Mumbai Coffee Company, Mahavir Nagar",
+      "area": "malad-borivali",
+      "neighborhood": "Mahavir Nagar, Kandivali West",
+      "address": "Room 08, Anthony Chawl, Mahavir Nagar, Near Siddhi Sai Mandir, Kandivali West, Mumbai",
+      "latitude": 19.215288,
+      "longitude": 72.838064,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Mumbai%20Coffee%20Company%2C%20Mahavir%20Nagar%2C%20Room%2008%2C%20Anthony%20Chawl%2C%20Mahavir%20Nagar%2C%20Near%20Siddhi%20Sai%20Mandir%2C%20Kandivali%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Mahavir Nagar. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2.4,
+        "seating": 3.4,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Visit during off-peak hours to avoid crowded seating areas” (wanderlog.com)",
+        "seating": "“The ambiance of the cafe is cozy and inviting, with comfortable seating and pleasant decor.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "wanderlog.com"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "nude-food-cafe-prabhadevi",
+      "name": "Nude Food Café, Prabhadevi",
+      "area": "central-mumbai",
+      "neighborhood": "Prabhadevi",
+      "address": "364, Dhuru Lodge, Veer Savarkar Marg, SVS Road, Prabhadevi, Mumbai",
+      "latitude": 19.014587,
+      "longitude": 72.826234,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nude%20Food%20Caf%C3%A9%2C%20Prabhadevi%2C%20364%2C%20Dhuru%20Lodge%2C%20Veer%20Savarkar%20Marg%2C%20SVS%20Road%2C%20Prabhadevi%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Prabhadevi. Published evidence covers 3 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 3.3,
+        "seating": 3.4,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Reviewers praise the clean and inclusive interiors, calm ambiance amidst the bustling area” (wanderlog.com)",
+        "seating": "“highlight the cozy outdoor seating area as a favorite spot” (wanderlog.com)",
+        "work": "“Reserve your spot if you plan to work at the cafe” (wanderlog.com)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "wanderlog.com",
+        "spinach.guide"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.4,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "messy-adda-sion",
+      "name": "Messy Adda, Sion",
+      "area": "eastern-suburbs",
+      "neighborhood": "Sion",
+      "address": "Plot 6-9, Opposite Midas CHS, Bhaudaji Road Extension, Sion, Mumbai",
+      "latitude": 19.033724,
+      "longitude": 72.854814,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Messy%20Adda%2C%20Sion%2C%20Plot%206-9%2C%20Opposite%20Midas%20CHS%2C%20Bhaudaji%20Road%20Extension%2C%20Sion%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Sion. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.2,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“like a warm cozy cafe very well designed.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "ringo-vikhroli",
+      "name": "Ringo, Vikhroli",
+      "area": "eastern-suburbs",
+      "neighborhood": "Vikhroli",
+      "address": "Bearing CTS 51/B, Sculpture Park Plot, Ground/1st Floor, Ward N, Vikhroli, Mumbai",
+      "latitude": 19.11148,
+      "longitude": 72.928021,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ringo%2C%20Vikhroli%2C%20Bearing%20CTS%2051%2FB%2C%20Sculpture%20Park%20Plot%2C%20Ground%2F1st%20Floor%2C%20Ward%20N%2C%20Vikhroli%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Vikhroli. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.3,
+        "work": 3.4
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“Beautiful Ambience,nice interiors,cosy place,loved it.” (district.in)",
+        "work": "“Chill Place to have coffee, a little bite and work.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "big-scoop-cafe-vasant-vihar",
+      "name": "Big Scoop Cafe, Vasant Vihar",
+      "area": "thane",
+      "neighborhood": "Vasant Vihar, Thane West",
+      "address": "Shop 10, Block 1, Emerald Plaza, Hiranandani Meadows, Manpada, Gladys Alwares Road, Near Saraswat Bank, Vasant Vihar, Thane West, Thane",
+      "latitude": 19.22279,
+      "longitude": 72.966542,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Big%20Scoop%20Cafe%2C%20Vasant%20Vihar%2C%20Shop%2010%2C%20Block%201%2C%20Emerald%20Plaza%2C%20Hiranandani%20Meadows%2C%20Manpada%2C%20Gladys%20Alwares%20Road%2C%20Near%20Saraswat%20Bank%2C%20Vasant%20Vihar%2C%20Thane%20West%2C%20Thane",
+      "openingHours": null,
+      "editorialNote": "A cafe in Vasant Vihar. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.4,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“It has 2 floors and comfortable seating place.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "kaffee-nostalgic-sector-29",
+      "name": "Kaffee Nostalgic, Sector 29",
+      "area": "navi-mumbai",
+      "neighborhood": "Sector 29, Vashi",
+      "address": "Shop 8, Plot 101, Om Shiv Parvati Apartment, Sector 29, Vashi, Navi Mumbai",
+      "latitude": 19.089356,
+      "longitude": 73.007363,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaffee%20Nostalgic%2C%20Sector%2029%2C%20Shop%208%2C%20Plot%20101%2C%20Om%20Shiv%20Parvati%20Apartment%2C%20Sector%2029%2C%20Vashi%2C%20Navi%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Sector 29, added from a public listing. Not yet scored for working: we have no verified wifi, power or seating details.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": null,
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": null,
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cafe-70-degree-celcius-seawoods",
+      "name": "Cafe 70 Degree Celcius, Seawoods",
+      "area": "navi-mumbai",
+      "neighborhood": "Seawoods",
+      "address": "Shop 18, Plot 1-1C, Seawoods, Navi Mumbai",
+      "latitude": 19.021675,
+      "longitude": 73.018624,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%2070%20Degree%20Celcius%2C%20Seawoods%2C%20Shop%2018%2C%20Plot%201-1C%2C%20Seawoods%2C%20Navi%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Seawoods. Published evidence covers 2 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": 2.2,
+        "seating": 2.3,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": "Loud",
+        "seating": "Limited",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": "“Although during the peak hours their crowd management did seem to be pretty low” (district.in)",
+        "seating": "“The ambiance and service is good, but they have a limited seating capacity.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": null,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "cherry-chocolatte-versova",
+      "name": "Cherry & Chocolatte, Versova",
+      "area": "andheri-juhu",
+      "neighborhood": "Versova, Andheri West",
+      "address": "244, Kamagar Nagar, JP Road, Versova, Andheri West, Mumbai",
+      "latitude": 19.13688,
+      "longitude": 72.812277,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cherry%20%26%20Chocolatte%2C%20Versova%2C%20244%2C%20Kamagar%20Nagar%2C%20JP%20Road%2C%20Versova%2C%20Andheri%20West%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Versova. Published evidence covers 4 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": 3.4,
+        "quiet": 3.2,
+        "seating": 3.4,
+        "work": 3.6
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": "Some",
+        "chargingNote": null,
+        "noise": "Moderate",
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": "long",
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": "“they've charging point for laptops and mobile charge at almost every table in the cafe” (district.in)",
+        "quiet": "“A calm space for conversations, reading, or work” (poptates.co.in)",
+        "seating": "“It looks small from the outside but is quite spacious yet cozy from inside.” (district.in)",
+        "work": "“so one can work their as well with a cup of coffee.” (district.in)"
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in",
+        "poptates.co.in"
+      ],
+      "lastVerifiedAt": "2026-12-31",
+      "publicRating": null,
+      "synthesis": null,
+      "workability": 3.4,
+      "images": [],
+      "menuUrl": null
+    },
+    {
+      "slug": "trader-s-tryst-cafe-pant-nagar",
+      "name": "Trader's Tryst Cafe, Pant Nagar",
+      "area": "eastern-suburbs",
+      "neighborhood": "Pant Nagar, Ghatkopar East",
+      "address": "Shop 16, Tower F Farm, Aaradya One Earth Naidu Colony, Pant Nagar, Ghatkopar East, Mumbai",
+      "latitude": 19.08333,
+      "longitude": 72.911504,
+      "website": null,
+      "instagram": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Trader%27s%20Tryst%20Cafe%2C%20Pant%20Nagar%2C%20Shop%2016%2C%20Tower%20F%20Farm%2C%20Aaradya%20One%20Earth%20Naidu%20Colony%2C%20Pant%20Nagar%2C%20Ghatkopar%20East%2C%20Mumbai",
+      "openingHours": null,
+      "editorialNote": "A cafe in Pant Nagar. Published evidence covers 1 of the 5 work factors; the quotes and sources are below.",
+      "whyWeRecommend": "",
+      "scores": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": 3.2,
+        "work": null
+      },
+      "attrs": {
+        "wifi": null,
+        "charging": null,
+        "chargingNote": null,
+        "noise": null,
+        "seating": "Some tables",
+        "seatingStyles": null,
+        "stay": null,
+        "peakCrowd": null,
+        "avgFoodCost": null
+      },
+      "evidence": {
+        "wifi": null,
+        "charging": null,
+        "quiet": null,
+        "seating": "“The ambiance was cozy and inviting, making it a perfect place to relax and enjoy good food.” (district.in)",
+        "work": null
+      },
+      "toggles": [],
+      "tags": [],
+      "sources": [
+        "district.in"
+      ],
+      "lastVerifiedAt": "2026-12-31",
       "publicRating": null,
       "synthesis": null,
       "workability": null,
